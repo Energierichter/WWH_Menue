@@ -1,0 +1,384 @@
+{
+  "week": {
+    "from": "2026-11-30",
+    "to": "2026-12-04"
+  },
+  "notes": [
+    "Für externe Gäste gilt der Einlass ab 12.15 Uhr und wir erheben einen Preisaufschlag von 15%.",
+    "Bitte beachten Sie unser Angebot an der Salat-Theke pro 100 g 1,60 €",
+    "Beilagen 1,70€; Desserts: 2,10€"
+  ],
+  "days": [
+    {
+      "date": "2026-11-30",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Mais",
+          "price": "1,30 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Blumenkohl Masala / Cashew / Basmatireis",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Kräuter Hackbällchen / Paprikasauce / Reis / Blattsalat",
+          "price": "6,90 € - 7,40 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a1",
+            "c",
+            "g",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "Chicken Mangoburger / Chutney / Rucola / Pommes",
+          "price": "7,60 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "a1",
+            "c",
+            "i",
+            "j"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Tomate",
+          "price": "1,30 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Ofenkürbis / Linsengemüse / Feldsalat",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j",
+            "o"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Fried Chicken / Wedges / Chili Mayo / Coleslaw",
+          "price": "6,90 € - 7,40 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "a1",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "Grünes Thaicurry (scharf!) / Huhn / Gemüse / Jasminreis",
+          "price": "8,20 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "i",
+            "f",
+            "d",
+            "j",
+            "k"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Indische Linse",
+          "price": "1,30 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Grünkohlcurry / Erdnuss / Reis",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "e",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Fleischpflanzerl / Kartoffelpüree / Erbsen / Jus",
+          "price": "6,90 € - 7,40 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a1",
+            "c",
+            "g",
+            "i",
+            "j",
+            "o"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "Wirsing Schupfnudeln / Schwammerl / Sauerrahm",
+          "price": "6,80 €",
+          "tags": [],
+          "allergens": [
+            "a1",
+            "c",
+            "g",
+            "i",
+            "j"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Paprika",
+          "price": "1,30 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Kartoffelgulasch / Wurzelbrot / Sauerrahm",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a1",
+            "a2",
+            "a3",
+            "a4",
+            "i",
+            "j",
+            "k",
+            "o"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Cous Cous Tunis / Hähnchen / Karotten / Kartoffeln / Kichererbsen / Minzjoghurt",
+          "price": "6,90 € - 7,40 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "a1",
+            "g",
+            "i",
+            "j",
+            "h1"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "*Heimatteller* Münchner Schnitzel / Brezn - Senfpanade / Bratkartoffeln",
+          "price": "8,30 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a1",
+            "a2",
+            "c",
+            "g",
+            "i",
+            "j"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "Freitag",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Schwammerl",
+          "price": "1,30 €",
+          "tags": [],
+          "allergens": [
+            "a1",
+            "g",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Germknödel / Vanillesauce / Mohn",
+          "price": "5,90 €",
+          "tags": [],
+          "allergens": [
+            "a1",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Kaspressknödel / vegane Kraftbrühe / Wurzelgemüse",
+          "price": "6,90 € - 7,40 €",
+          "tags": [],
+          "allergens": [
+            "a1",
+            "a2",
+            "a3",
+            "c",
+            "g",
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "Seelachs gedämpft / Dillrahm / Salzkartoffeln / Broccoli",
+          "price": "9,80 €",
+          "tags": [],
+          "allergens": [
+            "a1",
+            "d",
+            "g",
+            "i",
+            "j",
+            "o"
+          ]
+        }
+      ]
+    }
+  ],
+  "weekly": [
+    {
+      "category": "Wochendessert",
+      "name": "Grießflammerie / Zimtapfel",
+      "price": "2,10 €",
+      "tags": [],
+      "allergens": [
+        "c",
+        "g",
+        "k"
+      ]
+    },
+    {
+      "category": "Wochendessert",
+      "name": "Schokoladenpudding / Vanillesahne",
+      "price": "2,10 €",
+      "tags": [],
+      "allergens": [
+        "g"
+      ]
+    },
+    {
+      "category": "Wochendessert",
+      "name": "New York Cheesecake / Kirsche",
+      "price": "2,10 €",
+      "tags": [],
+      "allergens": []
+    }
+  ],
+  "legend": {
+    "allergens": {
+      "a": "Gluten",
+      "a1": "Weizen",
+      "a2": "Roggen",
+      "a3": "Gerste",
+      "a4": "Hafer",
+      "a5": "Dinkel",
+      "b": "Krebstiere",
+      "c": "Ei",
+      "d": "Fische",
+      "e": "Erdnuss",
+      "f": "Soja",
+      "g": "Milch & Laktose",
+      "h": "Schalenfrucht",
+      "h1": "Mandel",
+      "h2": "Haselnuss",
+      "h3": "Walnuss",
+      "h4": "Cashew",
+      "h5": "Pistazie",
+      "i": "Sellerie",
+      "j": "Senf/Senfsaat",
+      "k": "Sesam",
+      "l": "Schwefeldioxid",
+      "m": "Lupin",
+      "n": "Weichtiere",
+      "o": "Kann Alkohol enthalten"
+    }
+  },
+  "restaurant": "stmuv",
+  "fetchedAt": "2026-11-30T09:25:31+00:00"
+}

@@ -1,0 +1,397 @@
+{
+  "week": {
+    "from": "2026-11-30",
+    "to": "2026-12-03"
+  },
+  "notes": [
+    "Frische Salate selbst gestalten 100gr./ 1,31 €",
+    "Beilagen zur Selbstbedienung - geschmort, gedünstet oder gebraten für € 1,40 / Portion",
+    "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
+  ],
+  "days": [
+    {
+      "date": "2026-11-30",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Low Carb - Hähnchenbrust mit Zitrone & Thymian",
+          "description": "Saftig gegarte Hähnchenbrust mit aromatischer Zitronen-Thymian-Marinade und buntem Ofengemüse mit Kichererbsen",
+          "price": "7,70 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Rostbratwürstl",
+          "description": "Knusprig gebratene Rostbratwürstl auf mildem Filder Apfel-Sauerkraut mit Kümmel und goldbraunen Röstzwiebeln.",
+          "price": "6,50 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Kartoffelpüree",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Kürbis Gnocchi mit Maronen, Pilzen & Salbei",
+          "description": "Goldbraun gebratene Kürbis-Gnocchi mit aromatischen Waldpilzen, gerösteten Maronen, duftendem Salbei und frisch geriebenem Parmesan.",
+          "price": "6,30 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Grünkohl-Graupen-Pfanne mit Ofenkürbis – Vegan",
+          "description": "Herzhaft geschmorter Grünkohl mit Graupen, Zwiebeln und Senf, dazu würziger Ofenkürbis und geröstete Kürbiskerne.",
+          "price": "5,50 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a",
+            "i",
+            "j"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Gebratenes St. Petersfisch Filet",
+          "description": "Saftig gebratenes Filet vom St. Petersfisch mit feiner Zitronen-Kapern-Sauce und frischen Kräutern.",
+          "price": "6,40 €",
+          "tags": [
+            "fisch",
+            "fleisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Petersilienkartoffeln",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Herzhafter Rahmfleck",
+          "description": "Frisch aus dem Ofen gebackener Rahmfleck mit cremigem Sauerrahm, würzigem Speck, geschmorten Zwiebeln und frischem Schnittlauch.",
+          "price": "7,00 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Ofenkartoffel mit Raclettekäse",
+          "description": "Große Ofenkartoffel mit frisch geschmolzenem Raclettekäse, Essiggurke, knusprigen Röstzwiebeln und winterlichem Feldsalat.",
+          "price": "4,50 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "g",
+            "7"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Linsen Dahl mit Spinat",
+          "description": "Cremiges Rote Linsen Dahl mit Spinat und Kokosmilch gekocht. Serviert mit braunen Bio Reis",
+          "price": "5,80 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Putenschnitzel in Kürbiskernpanade",
+          "description": "Saftiges Putenschnitzel, frisch in knuspriger Kürbiskernpanade ausgebacken, mit Zitrone und Preiselbeeren.",
+          "price": "6,40 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Warmer Kartoffel-Gurkensalat",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Ofenfrischer Kaiserschmarrn",
+          "description": "Locker gebackener, goldbraun karamellisierter Kaiserschmarrn mit winterlichem Bratapfelkompott. Auf Wunsch mit Rumrosinen. Auch als Dessert Portion",
+          "price": "6,40 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Rahmpilze mit Spinatknödeln",
+          "description": "Hausgemachte Spinatknödel auf cremigen Rahmpilzen mit Thymian, Petersilie und frisch geriebenem Bergkäse.",
+          "price": "6,00 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Indisches Blumenkohl-Kichererbsen-Curry",
+          "description": "Zarter Blumenkohl und Kichererbsen in würziger Tomaten-Currysauce mit Ingwer, Kreuzkümmel und Koriander, dazu duftender Basmatireis.",
+          "price": "6,40 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Puten-Paprikagulasch",
+          "description": "Zart geschmortes Putenfleisch mit bunten Paprikaschoten und Zwiebeln in einer kräftigen, leicht cremigen Paprikasauce.",
+          "price": "6,00 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "g",
+            "i",
+            "l"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Dinkel Spätzle",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Winterlicher Rinderbraten mit Lebkuchenjus",
+          "description": "Über Nacht langsam geschmorter Rinderbraten mit kräftiger, fein mit Lebkuchengewürzen abgeschmeckter Bratensauce",
+          "price": "6,40 €",
+          "tags": [
+            "rind"
+          ],
+          "allergens": [
+            "i",
+            "j",
+            "l"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Kartoffelknödel",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ],
+          "unknown": true
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Rösti mit Räucherlachs und Meerrettich",
+          "description": "Knusprig gebackenes Rösti, getoppt mit rahmigen Gurken-Dill-Salat, Räucherlachs und Kren",
+          "price": "6,50 €",
+          "tags": [
+            "fisch"
+          ],
+          "allergens": [
+            "a",
+            "d",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Geschmorter Spitzkohl auf Beluga Linsen",
+          "description": "Geschmorter Spitzkohl mit Belugalinsen, Senf-Zwiebel-Jus und gerösteten Haselnüssen",
+          "price": "6,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "f",
+            "h",
+            "hb",
+            "i",
+            "k"
+          ]
+        }
+      ]
+    }
+  ],
+  "weekly": [],
+  "legend": {
+    "allergens": {
+      "a": "Glutenhaltiges Getreide",
+      "aa": "Dinkel/Khorasan-Weizen",
+      "ab": "Roggen",
+      "ac": "Gerste",
+      "ad": "Hafer",
+      "ae": "Kamut",
+      "b": "Krebstiere",
+      "c": "Eier",
+      "d": "Fisch",
+      "e": "Erdnüsse",
+      "f": "Soja",
+      "g": "Milch/Laktose",
+      "h": "Schalenfrüchte",
+      "ha": "Mandeln",
+      "hb": "Haselnüsse",
+      "hc": "Walnüsse",
+      "hd": "Kaschunüsse",
+      "he": "Pecannüsse",
+      "hf": "Paranüsse",
+      "hg": "Pistazien",
+      "hh": "Macadamianüsse",
+      "i": "Sellerie",
+      "j": "Senf",
+      "k": "Sesam",
+      "l": "Schwefeldioxid/Sulfite",
+      "m": "Lupinen",
+      "n": "Weichtiere",
+      "1": "mit Farbstoff",
+      "2": "mit Konservierungsstoff",
+      "3": "mit Nitritpökelsalz",
+      "4": "mit Antioxidationsmittel",
+      "5": "mit Geschmacksverstärker",
+      "6": "mit Phosphat",
+      "7": "mit Süßungsmittel",
+      "8": "geschwefelt",
+      "9": "gewachst",
+      "10": "geschwärzt",
+      "11": "koffeinhaltig",
+      "12": "chininhaltig",
+      "13": "mit kakaohaltiger Fettglasur"
+    }
+  },
+  "restaurant": "baywa",
+  "fetchedAt": "2026-11-30T09:25:31+00:00"
+}
