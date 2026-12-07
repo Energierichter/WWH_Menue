@@ -1,7 +1,7 @@
 {
   "week": {
-    "from": "2026-11-30",
-    "to": "2026-12-03"
+    "from": "2026-12-07",
+    "to": "2026-12-10"
   },
   "notes": [
     "Frische Salate selbst gestalten 100gr./ 1,31 €",
@@ -10,7 +10,7 @@
   ],
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "weekday": "Montag",
       "dishes": [
         {
@@ -24,32 +24,42 @@
         },
         {
           "category": "Genuss & Leben",
-          "name": "Low Carb - Hähnchenbrust mit Zitrone & Thymian",
-          "description": "Saftig gegarte Hähnchenbrust mit aromatischer Zitronen-Thymian-Marinade und buntem Ofengemüse mit Kichererbsen",
-          "price": "7,70 €",
+          "name": "Chili Con Carne",
+          "description": "Herzhaftes Chili mit Rinderhackfleisch, Kidneybohnen, Paprika und Mais in einer kräftigen, leicht pikanten Tomatensauce.",
+          "price": "7,00 €",
           "tags": [
-            "geflügel"
+            "rind"
           ],
           "allergens": []
         },
         {
+          "category": "Genuss & Leben",
+          "name": "Reis",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
           "category": "Wochenaktion",
-          "name": "Rostbratwürstl",
-          "description": "Knusprig gebratene Rostbratwürstl auf mildem Filder Apfel-Sauerkraut mit Kümmel und goldbraunen Röstzwiebeln.",
+          "name": "Norddeutscher Grünkohl",
+          "description": "Traditionell geschmorter Grünkohl mit saftigem Kasseler, würziger Wurst und mittelscharfem Senf.",
           "price": "6,50 €",
           "tags": [
             "fleisch"
           ],
           "allergens": [
-            "2",
-            "3",
-            "4",
-            "5"
+            "i",
+            "j"
           ]
         },
         {
           "category": "Wochenaktion",
-          "name": "Kartoffelpüree",
+          "name": "Salzkartoffeln",
           "description": "",
           "price": "1,60 €",
           "tags": [
@@ -61,36 +71,32 @@
         },
         {
           "category": "Show Cooking",
-          "name": "Kürbis Gnocchi mit Maronen, Pilzen & Salbei",
-          "description": "Goldbraun gebratene Kürbis-Gnocchi mit aromatischen Waldpilzen, gerösteten Maronen, duftendem Salbei und frisch geriebenem Parmesan.",
-          "price": "6,30 €",
-          "tags": [
-            "vegetarisch"
-          ],
+          "name": "Tomaten-Bruschetta mit Kürbishummus",
+          "description": "Geröstetes Sauerteigbrot, gebacken mit Tomaten, cremigem Kürbishummus, Granatapfelkernen, frischer Minze und Zitronenabrieb. Dazu ein kleiner Blattsalat mit Zitronen-Senf-Dressing.",
+          "price": "6,70 €",
+          "tags": [],
           "allergens": [
             "a",
-            "c",
-            "g"
-          ]
+            "k"
+          ],
+          "unknown": true
         },
         {
           "category": "Vegetarische / Vegane Oase",
-          "name": "Grünkohl-Graupen-Pfanne mit Ofenkürbis – Vegan",
-          "description": "Herzhaft geschmorter Grünkohl mit Graupen, Zwiebeln und Senf, dazu würziger Ofenkürbis und geröstete Kürbiskerne.",
-          "price": "5,50 €",
+          "name": "Chili Sin Carne",
+          "description": "Würziges Chili mit Linsen, Kidneybohnen, schwarzen Bohnen, Paprika, Mais und Tomaten, abgeschmeckt mit Kreuzkümmel und geräuchertem Paprikapulver, dazu Reis.",
+          "price": "6,50 €",
           "tags": [
             "vegan"
           ],
           "allergens": [
-            "a",
-            "i",
-            "j"
+            "i"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "weekday": "Dienstag",
       "dishes": [
         {
@@ -104,71 +110,70 @@
         },
         {
           "category": "Genuss & Leben",
-          "name": "Gebratenes St. Petersfisch Filet",
-          "description": "Saftig gebratenes Filet vom St. Petersfisch mit feiner Zitronen-Kapern-Sauce und frischen Kräutern.",
-          "price": "6,40 €",
+          "name": "WALLER \"Tafelspitz\"",
+          "description": "Im Wurzelsud gedünstetes Wallerfilet mit frischen Meerrettich",
+          "price": "6,20 €",
           "tags": [
-            "fisch",
-            "fleisch"
+            "rind"
           ],
           "allergens": [
-            "g"
+            "g",
+            "i"
           ]
         },
         {
           "category": "Genuss & Leben",
-          "name": "Petersilienkartoffeln",
+          "name": "Butterkartoffeln",
           "description": "",
           "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
+          "tags": [],
           "allergens": [
             "g"
-          ]
+          ],
+          "unknown": true
         },
         {
           "category": "Wochenaktion",
-          "name": "Herzhafter Rahmfleck",
-          "description": "Frisch aus dem Ofen gebackener Rahmfleck mit cremigem Sauerrahm, würzigem Speck, geschmorten Zwiebeln und frischem Schnittlauch.",
-          "price": "7,00 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Ofenkartoffel mit Raclettekäse",
-          "description": "Große Ofenkartoffel mit frisch geschmolzenem Raclettekäse, Essiggurke, knusprigen Röstzwiebeln und winterlichem Feldsalat.",
-          "price": "4,50 €",
-          "tags": [
-            "vegetarisch"
-          ],
+          "name": "Grünkohl-Pasta mit Salsiccia",
+          "description": "Italienische Pasta mit würziger Salsiccia, zartem Grünkohl, Knoblauch, Chili und frischem Zitronenabrieb, verfeinert mit Parmesan.",
+          "price": "6,50 €",
+          "tags": [],
           "allergens": [
             "a",
             "g",
-            "7"
+            "i"
+          ],
+          "unknown": true
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Levante Bowl",
+          "description": "Zitronen Harissa Bulgur mit Minze, Ofen Kürbis, eingelegtes Rotkraut, weißer Bohnenhummus, Falafel und Orangen Tahini Dressing",
+          "price": "7,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a",
+            "k"
           ]
         },
         {
           "category": "Vegetarische / Vegane Oase",
-          "name": "Linsen Dahl mit Spinat",
-          "description": "Cremiges Rote Linsen Dahl mit Spinat und Kokosmilch gekocht. Serviert mit braunen Bio Reis",
-          "price": "5,80 €",
+          "name": "Gerösteter Blumenkohl mit Brotgewürzen",
+          "description": "Im Ofen gerösteter Blumenkohl mit Kümmel, Fenchel und Koriander, dazu geschmorte Schalotten, süße Datteln und frische Petersilie. Serviert mit Getreidereis",
+          "price": "6,00 €",
           "tags": [
             "vegan"
           ],
-          "allergens": []
+          "allergens": [
+            "a"
+          ]
         }
       ]
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "weekday": "Mittwoch",
       "dishes": [
         {
@@ -182,11 +187,11 @@
         },
         {
           "category": "Genuss & Leben",
-          "name": "Putenschnitzel in Kürbiskernpanade",
-          "description": "Saftiges Putenschnitzel, frisch in knuspriger Kürbiskernpanade ausgebacken, mit Zitrone und Preiselbeeren.",
-          "price": "6,40 €",
+          "name": "Schweineschnitzel in Cornflakes-Panade",
+          "description": "Frisch paniertes Schnitzel vom bayrischen Schwein in besonders knuspriger Cornflakes-Kruste, serviert mit fruchtigem Preiselbeer-Dip.",
+          "price": "6,00 €",
           "tags": [
-            "geflügel"
+            "schwein"
           ],
           "allergens": [
             "a",
@@ -196,58 +201,63 @@
         },
         {
           "category": "Genuss & Leben",
-          "name": "Warmer Kartoffel-Gurkensalat",
+          "name": "\"freibad\" Pommes",
           "description": "",
           "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Ofenfrischer Kaiserschmarrn",
-          "description": "Locker gebackener, goldbraun karamellisierter Kaiserschmarrn mit winterlichem Bratapfelkompott. Auf Wunsch mit Rumrosinen. Auch als Dessert Portion",
-          "price": "6,40 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Rahmpilze mit Spinatknödeln",
-          "description": "Hausgemachte Spinatknödel auf cremigen Rahmpilzen mit Thymian, Petersilie und frisch geriebenem Bergkäse.",
-          "price": "6,00 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Indisches Blumenkohl-Kichererbsen-Curry",
-          "description": "Zarter Blumenkohl und Kichererbsen in würziger Tomaten-Currysauce mit Ingwer, Kreuzkümmel und Koriander, dazu duftender Basmatireis.",
-          "price": "6,40 €",
           "tags": [
             "vegan"
           ],
           "allergens": []
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Grünkohl-Kartoffel-Auflauf",
+          "description": "Herzhafter Auflauf aus zartem Grünkohl und Kartoffeln, mit würzigem Bergkäse goldbraun überbacken. Dazu knusprige Röstzwiebeln und frischer Kräuterschmand.",
+          "price": "5,50 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "g",
+            "i"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Portugiesisches Piri-Piri-Maishendl",
+          "description": "Knusprig gebratene Maishendlkeule mit geräucherter Paprika, Chili, Knoblauch und frischer Zitrone",
+          "price": "5,50 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Arroz de Tomate - portugiesischer Tomatenreis",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Thai-Kokos-Curry mit Tofu",
+          "description": "Aromatisches Thai-Curry mit buntem Gemüse, Bio-Tofu, Ingwer und duftenden asiatischen Gewürzen in cremiger Kokosmilch, dazu Jasminreis.",
+          "price": "6,50 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "f"
+          ]
         }
       ]
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "weekday": "Donnerstag",
       "dishes": [
         {
@@ -261,23 +271,46 @@
         },
         {
           "category": "Genuss & Leben",
-          "name": "Puten-Paprikagulasch",
-          "description": "Zart geschmortes Putenfleisch mit bunten Paprikaschoten und Zwiebeln in einer kräftigen, leicht cremigen Paprikasauce.",
-          "price": "6,00 €",
+          "name": "Ofenfrischer Leberkäse mit Rahmspinat",
+          "description": "Saftiger, ofenfrischer Leberkäse mit cremigem Rahmspinat, fein abgeschmeckt mit Muskat.",
+          "price": "5,00 €",
           "tags": [
-            "geflügel"
+            "schwein"
           ],
           "allergens": [
-            "g",
-            "i",
-            "l"
+            "g"
           ]
         },
         {
           "category": "Genuss & Leben",
-          "name": "Dinkel Spätzle",
+          "name": "Bratkartoffeln",
           "description": "",
           "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Asiatische Grünkohl-Bowl mit Miso-Hähnchen Streifen",
+          "description": "Mit Miso glasierte Hähnchenstreifen auf aromatischem Sushi-Reis, dazu Sesam-Teriyaki-Grünkohl, fruchtige Granatapfelkerne und gerösteter Sesam.",
+          "price": "7,20 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "f",
+            "k"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Winter Shakshuka",
+          "description": "Aromatisch geschmortes Wintergemüse in einer würzigen Tomaten-Paprika-Sauce mit Kreuzkümmel, Harissa und orientalischen Gewürzen. Dazu gebackenes Ei, Feta und frische Kräuter sowie Brot zum Dippen",
+          "price": "5,90 €",
           "tags": [
             "vegetarisch"
           ],
@@ -288,61 +321,14 @@
           ]
         },
         {
-          "category": "Wochenaktion",
-          "name": "Winterlicher Rinderbraten mit Lebkuchenjus",
-          "description": "Über Nacht langsam geschmorter Rinderbraten mit kräftiger, fein mit Lebkuchengewürzen abgeschmeckter Bratensauce",
-          "price": "6,40 €",
-          "tags": [
-            "rind"
-          ],
-          "allergens": [
-            "i",
-            "j",
-            "l"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Kartoffelknödel",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ],
-          "unknown": true
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Rösti mit Räucherlachs und Meerrettich",
-          "description": "Knusprig gebackenes Rösti, getoppt mit rahmigen Gurken-Dill-Salat, Räucherlachs und Kren",
-          "price": "6,50 €",
-          "tags": [
-            "fisch"
-          ],
-          "allergens": [
-            "a",
-            "d",
-            "g"
-          ]
-        },
-        {
           "category": "Vegetarische / Vegane Oase",
-          "name": "Geschmorter Spitzkohl auf Beluga Linsen",
-          "description": "Geschmorter Spitzkohl mit Belugalinsen, Senf-Zwiebel-Jus und gerösteten Haselnüssen",
-          "price": "6,00 €",
+          "name": "Cremiger Kürbis-Linsen-Topf",
+          "description": "Aromatischer Eintopf aus Kürbis und Linsen mit Kokosmilch, Ingwer und frischer Limette, abgerundet mit gerösteten Kernen.",
+          "price": "5,00 €",
           "tags": [
             "vegan"
           ],
-          "allergens": [
-            "f",
-            "h",
-            "hb",
-            "i",
-            "k"
-          ]
+          "allergens": []
         }
       ]
     }
@@ -393,5 +379,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-11-30T09:25:31+00:00"
+  "fetchedAt": "2026-12-07T09:25:08+00:00"
 }

@@ -1,7 +1,7 @@
 {
   "week": {
-    "from": "2026-11-30",
-    "to": "2026-12-04"
+    "from": "2026-12-07",
+    "to": "2026-12-11"
   },
   "notes": [
     "Täglich von 11:30 – 14:30 Uhr",
@@ -10,29 +10,28 @@
   ],
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "weekday": "Montag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Kürbisrisotto mit gegrillten Hähnchenstreifen",
+          "name": "Gegrilltes Rindersteak in Rotweinsoße an Bratkartoffeln und Salat Bouquet",
           "price": null,
           "tags": [
-            "geflügel"
+            "rind"
           ],
           "allergens": [
-            "D"
+            "L"
           ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Kartoffel-Gnocchi in Gorgonzalasoße mit Kürbis an Salat Bouquet",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "A",
             "D",
             "l1",
             "L"
@@ -41,95 +40,29 @@
       ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "weekday": "Dienstag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Rigatoni alla Bolognese an Beilagensalat",
-          "price": null,
-          "tags": [
-            "fleisch"
-          ],
-          "allergens": [
-            "D",
-            "l1",
-            "L"
-          ]
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Kartoffel-Gnocchi in Gorgonzalasoße mit Kürbis an Salat Bouquet",
-          "price": null,
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "A",
-            "D",
-            "l1",
-            "L"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "weekday": "Mittwoch",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Schweinebraten in Dunkelbiersoße an Kartoffelknödel und Blaukraut",
-          "price": null,
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "l1"
-          ]
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Kartoffel-Gnocchi in Gorgonzalasoße mit Kürbis an Salat Bouquet",
-          "price": null,
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "A",
-            "D",
-            "l1",
-            "L"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "weekday": "Donnerstag",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Hähnchen-Quesadilla mit Gemüse und Joghurt-Quark-Soße an Salat Bouquet",
+          "name": "Safranrisotto mit Hähnchenstreifen und Beilagensalat",
           "price": null,
           "tags": [
             "geflügel"
           ],
           "allergens": [
-            "l1",
             "D",
             "L"
           ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Kartoffel-Gnocchi in Gorgonzalasoße mit Kürbis an Salat Bouquet",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "A",
             "D",
             "l1",
             "L"
@@ -138,30 +71,85 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-09",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Schweinebraten in Dunkelbiersoße an Blaukraut und Kartoffelknödel",
+          "price": null,
+          "tags": [
+            "schwein"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Curryhähnchen mit Gemüse an Basmatireis nach indischer Art",
+          "price": null,
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "weekday": "Freitag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Seelachs in Tomatensoße mit Oliven und Kapern an Kräuterreis",
+          "name": "Linguine mit Garnelen und Kirschtomaten, Lauch und Zucchini",
           "price": null,
           "tags": [
             "fisch"
           ],
           "allergens": [
-            "B",
-            "D"
+            "l1",
+            "C"
           ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Kartoffel-Gnocchi in Gorgonzalasoße mit Kürbis an Salat Bouquet",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "A",
             "D",
             "l1",
             "L"
@@ -175,5 +163,5 @@
     "allergens": {}
   },
   "restaurant": "rothof",
-  "fetchedAt": "2026-11-30T09:25:31+00:00"
+  "fetchedAt": "2026-12-07T09:25:08+00:00"
 }

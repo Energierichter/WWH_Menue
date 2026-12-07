@@ -1,0 +1,383 @@
+{
+  "week": {
+    "from": "2026-12-07",
+    "to": "2026-12-10"
+  },
+  "notes": [
+    "Frische Salate selbst gestalten 100gr./ 1,31 €",
+    "Beilagen zur Selbstbedienung - geschmort, gedünstet oder gebraten für € 1,40 / Portion",
+    "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
+  ],
+  "days": [
+    {
+      "date": "2026-12-07",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Chili Con Carne",
+          "description": "Herzhaftes Chili mit Rinderhackfleisch, Kidneybohnen, Paprika und Mais in einer kräftigen, leicht pikanten Tomatensauce.",
+          "price": "7,00 €",
+          "tags": [
+            "rind"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Reis",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Norddeutscher Grünkohl",
+          "description": "Traditionell geschmorter Grünkohl mit saftigem Kasseler, würziger Wurst und mittelscharfem Senf.",
+          "price": "6,50 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Salzkartoffeln",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Tomaten-Bruschetta mit Kürbishummus",
+          "description": "Geröstetes Sauerteigbrot, gebacken mit Tomaten, cremigem Kürbishummus, Granatapfelkernen, frischer Minze und Zitronenabrieb. Dazu ein kleiner Blattsalat mit Zitronen-Senf-Dressing.",
+          "price": "6,70 €",
+          "tags": [],
+          "allergens": [
+            "a",
+            "k"
+          ],
+          "unknown": true
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Chili Sin Carne",
+          "description": "Würziges Chili mit Linsen, Kidneybohnen, schwarzen Bohnen, Paprika, Mais und Tomaten, abgeschmeckt mit Kreuzkümmel und geräuchertem Paprikapulver, dazu Reis.",
+          "price": "6,50 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "WALLER \"Tafelspitz\"",
+          "description": "Im Wurzelsud gedünstetes Wallerfilet mit frischen Meerrettich",
+          "price": "6,20 €",
+          "tags": [
+            "rind"
+          ],
+          "allergens": [
+            "g",
+            "i"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Butterkartoffeln",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [],
+          "allergens": [
+            "g"
+          ],
+          "unknown": true
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Grünkohl-Pasta mit Salsiccia",
+          "description": "Italienische Pasta mit würziger Salsiccia, zartem Grünkohl, Knoblauch, Chili und frischem Zitronenabrieb, verfeinert mit Parmesan.",
+          "price": "6,50 €",
+          "tags": [],
+          "allergens": [
+            "a",
+            "g",
+            "i"
+          ],
+          "unknown": true
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Levante Bowl",
+          "description": "Zitronen Harissa Bulgur mit Minze, Ofen Kürbis, eingelegtes Rotkraut, weißer Bohnenhummus, Falafel und Orangen Tahini Dressing",
+          "price": "7,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a",
+            "k"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Gerösteter Blumenkohl mit Brotgewürzen",
+          "description": "Im Ofen gerösteter Blumenkohl mit Kümmel, Fenchel und Koriander, dazu geschmorte Schalotten, süße Datteln und frische Petersilie. Serviert mit Getreidereis",
+          "price": "6,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Schweineschnitzel in Cornflakes-Panade",
+          "description": "Frisch paniertes Schnitzel vom bayrischen Schwein in besonders knuspriger Cornflakes-Kruste, serviert mit fruchtigem Preiselbeer-Dip.",
+          "price": "6,00 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "\"freibad\" Pommes",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Grünkohl-Kartoffel-Auflauf",
+          "description": "Herzhafter Auflauf aus zartem Grünkohl und Kartoffeln, mit würzigem Bergkäse goldbraun überbacken. Dazu knusprige Röstzwiebeln und frischer Kräuterschmand.",
+          "price": "5,50 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "g",
+            "i"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Portugiesisches Piri-Piri-Maishendl",
+          "description": "Knusprig gebratene Maishendlkeule mit geräucherter Paprika, Chili, Knoblauch und frischer Zitrone",
+          "price": "5,50 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Arroz de Tomate - portugiesischer Tomatenreis",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Thai-Kokos-Curry mit Tofu",
+          "description": "Aromatisches Thai-Curry mit buntem Gemüse, Bio-Tofu, Ingwer und duftenden asiatischen Gewürzen in cremiger Kokosmilch, dazu Jasminreis.",
+          "price": "6,50 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "f"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Ofenfrischer Leberkäse mit Rahmspinat",
+          "description": "Saftiger, ofenfrischer Leberkäse mit cremigem Rahmspinat, fein abgeschmeckt mit Muskat.",
+          "price": "5,00 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Bratkartoffeln",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Asiatische Grünkohl-Bowl mit Miso-Hähnchen Streifen",
+          "description": "Mit Miso glasierte Hähnchenstreifen auf aromatischem Sushi-Reis, dazu Sesam-Teriyaki-Grünkohl, fruchtige Granatapfelkerne und gerösteter Sesam.",
+          "price": "7,20 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "f",
+            "k"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Winter Shakshuka",
+          "description": "Aromatisch geschmortes Wintergemüse in einer würzigen Tomaten-Paprika-Sauce mit Kreuzkümmel, Harissa und orientalischen Gewürzen. Dazu gebackenes Ei, Feta und frische Kräuter sowie Brot zum Dippen",
+          "price": "5,90 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Cremiger Kürbis-Linsen-Topf",
+          "description": "Aromatischer Eintopf aus Kürbis und Linsen mit Kokosmilch, Ingwer und frischer Limette, abgerundet mit gerösteten Kernen.",
+          "price": "5,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        }
+      ]
+    }
+  ],
+  "weekly": [],
+  "legend": {
+    "allergens": {
+      "a": "Glutenhaltiges Getreide",
+      "aa": "Dinkel/Khorasan-Weizen",
+      "ab": "Roggen",
+      "ac": "Gerste",
+      "ad": "Hafer",
+      "ae": "Kamut",
+      "b": "Krebstiere",
+      "c": "Eier",
+      "d": "Fisch",
+      "e": "Erdnüsse",
+      "f": "Soja",
+      "g": "Milch/Laktose",
+      "h": "Schalenfrüchte",
+      "ha": "Mandeln",
+      "hb": "Haselnüsse",
+      "hc": "Walnüsse",
+      "hd": "Kaschunüsse",
+      "he": "Pecannüsse",
+      "hf": "Paranüsse",
+      "hg": "Pistazien",
+      "hh": "Macadamianüsse",
+      "i": "Sellerie",
+      "j": "Senf",
+      "k": "Sesam",
+      "l": "Schwefeldioxid/Sulfite",
+      "m": "Lupinen",
+      "n": "Weichtiere",
+      "1": "mit Farbstoff",
+      "2": "mit Konservierungsstoff",
+      "3": "mit Nitritpökelsalz",
+      "4": "mit Antioxidationsmittel",
+      "5": "mit Geschmacksverstärker",
+      "6": "mit Phosphat",
+      "7": "mit Süßungsmittel",
+      "8": "geschwefelt",
+      "9": "gewachst",
+      "10": "geschwärzt",
+      "11": "koffeinhaltig",
+      "12": "chininhaltig",
+      "13": "mit kakaohaltiger Fettglasur"
+    }
+  },
+  "restaurant": "baywa",
+  "fetchedAt": "2026-12-07T09:25:08+00:00"
+}

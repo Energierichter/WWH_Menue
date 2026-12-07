@@ -1,0 +1,167 @@
+{
+  "week": {
+    "from": "2026-12-07",
+    "to": "2026-12-11"
+  },
+  "notes": [
+    "Täglich von 11:30 – 14:30 Uhr",
+    "Zum Mitnehmen: Je € 12,90 und zu jedem Gericht gibt es eine süße Überraschung!",
+    "Für die Bestellung rufen Sie einfach an: 089 / 91 62 62"
+  ],
+  "days": [
+    {
+      "date": "2026-12-07",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Gegrilltes Rindersteak in Rotweinsoße an Bratkartoffeln und Salat Bouquet",
+          "price": null,
+          "tags": [
+            "rind"
+          ],
+          "allergens": [
+            "L"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Safranrisotto mit Hähnchenstreifen und Beilagensalat",
+          "price": null,
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "D",
+            "L"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Schweinebraten in Dunkelbiersoße an Blaukraut und Kartoffelknödel",
+          "price": null,
+          "tags": [
+            "schwein"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Curryhähnchen mit Gemüse an Basmatireis nach indischer Art",
+          "price": null,
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "Freitag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Linguine mit Garnelen und Kirschtomaten, Lauch und Zucchini",
+          "price": null,
+          "tags": [
+            "fisch"
+          ],
+          "allergens": [
+            "l1",
+            "C"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "D",
+            "l1",
+            "L"
+          ]
+        }
+      ]
+    }
+  ],
+  "weekly": [],
+  "legend": {
+    "allergens": {}
+  },
+  "restaurant": "rothof",
+  "fetchedAt": "2026-12-07T09:25:08+00:00"
+}

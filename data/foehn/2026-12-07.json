@@ -1,0 +1,70 @@
+{
+  "kind": "images",
+  "week": {
+    "from": "2026-12-07",
+    "to": "2026-12-13"
+  },
+  "notes": [],
+  "days": [],
+  "weekly": [],
+  "images": [
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/b0f6b08a-f91a-4c11-88dc-193d9ff39e9d/image.jpg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/b0f6b08a-f91a-4c11-88dc-193d9ff39e9d/image.jpg?format=750w",
+      "section": "Tagesmenü",
+      "alt": "Tagesmenü"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/130e5a24-69fe-4642-a517-c4c2e90041c4/IMG_3680.jpeg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/130e5a24-69fe-4642-a517-c4c2e90041c4/IMG_3680.jpeg?format=750w",
+      "section": "Zum Mitnehmen",
+      "alt": "Zum Mitnehmen"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/f21c0f71-8c1a-41d5-a4d8-2fdde0996ebf/IMG_3679.jpeg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/f21c0f71-8c1a-41d5-a4d8-2fdde0996ebf/IMG_3679.jpeg?format=750w",
+      "section": "Pinsa & Salat zum Mitnehmen",
+      "alt": "Pinsa & Salat zum Mitnehmen"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/80aea8d6-2b63-457b-b62e-37eda2841902/IMG_4293.jpeg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/80aea8d6-2b63-457b-b62e-37eda2841902/IMG_4293.jpeg?format=750w",
+      "section": "Aktuelles",
+      "alt": "Aktuelles"
+    }
+  ],
+  "legend": {
+    "allergens": {}
+  },
+  "restaurant": "foehn",
+  "fetchedAt": "2026-12-07T09:25:08+00:00",
+  "daily": {
+    "date": "2026-11-24",
+    "source": "Foto der Tafel vor Ort",
+    "photo": "assets/menus/foehn-2026-11-24.jpg",
+    "title": "Mittagsmenü heute",
+    "dishes": [
+      {
+        "category": "Menü 1",
+        "name": "Roastbeef-Carpaccio & Pasta Amatriciana",
+        "description": "Roastbeefbraten-Carpaccio mit Rucola und Babymozzarella · danach Pasta Amatriciana",
+        "price": "14,90 €",
+        "tags": [
+          "rind",
+          "schwein"
+        ],
+        "allergens": []
+      },
+      {
+        "category": "Menü 2",
+        "name": "Hühnersuppe & Truthahn-Rollbraten",
+        "description": "Hühnersuppe mit Hühnerfleisch · danach Truthahn-Rollbraten mit Rahmwirsing",
+        "price": "16,90 €",
+        "tags": [
+          "geflügel"
+        ],
+        "allergens": []
+      }
+    ]
+  }
+}
