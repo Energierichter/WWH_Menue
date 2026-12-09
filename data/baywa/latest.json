@@ -10,92 +10,6 @@
   ],
   "days": [
     {
-      "date": "2026-12-07",
-      "weekday": "Montag",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Chili Con Carne",
-          "description": "Herzhaftes Chili mit Rinderhackfleisch, Kidneybohnen, Paprika und Mais in einer kräftigen, leicht pikanten Tomatensauce.",
-          "price": "7,00 €",
-          "tags": [
-            "rind"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Reis",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Norddeutscher Grünkohl",
-          "description": "Traditionell geschmorter Grünkohl mit saftigem Kasseler, würziger Wurst und mittelscharfem Senf.",
-          "price": "6,50 €",
-          "tags": [
-            "fleisch"
-          ],
-          "allergens": [
-            "i",
-            "j"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Salzkartoffeln",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Tomaten-Bruschetta mit Kürbishummus",
-          "description": "Geröstetes Sauerteigbrot, gebacken mit Tomaten, cremigem Kürbishummus, Granatapfelkernen, frischer Minze und Zitronenabrieb. Dazu ein kleiner Blattsalat mit Zitronen-Senf-Dressing.",
-          "price": "6,70 €",
-          "tags": [],
-          "allergens": [
-            "a",
-            "k"
-          ],
-          "unknown": true
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Chili Sin Carne",
-          "description": "Würziges Chili mit Linsen, Kidneybohnen, schwarzen Bohnen, Paprika, Mais und Tomaten, abgeschmeckt mit Kreuzkümmel und geräuchertem Paprikapulver, dazu Reis.",
-          "price": "6,50 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "i"
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
       "weekday": "Dienstag",
       "dishes": [
@@ -379,5 +293,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-07T09:25:08+00:00"
+  "fetchedAt": "2026-12-09T09:49:10+00:00"
 }
