@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:49:10+00:00",
+  "updatedAt": "2026-12-10T09:57:48+00:00",
   "restaurants": [
     {
       "id": "stmuv",
@@ -17,7 +17,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     },
     {
       "id": "baywa",
@@ -35,7 +35,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     },
     {
       "id": "foehn",
@@ -55,7 +55,7 @@
         "2026-11-16"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "images"
     },
     {
@@ -76,7 +76,7 @@
         "2026-11-16"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     },
     {
       "id": "cedar-lounge",
@@ -90,7 +90,7 @@
       "emoji": "🌲",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -106,7 +106,7 @@
       "emoji": "🍛",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -120,7 +120,7 @@
       "emoji": "🥐",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -136,7 +136,7 @@
       "emoji": "🥖",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     },
     {
       "id": "030-kebap",
@@ -150,7 +150,7 @@
       "emoji": "🥙",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -165,7 +165,7 @@
       "emoji": "🥢",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -181,7 +181,7 @@
       "info": "Wechselndes Angebot an mehreren Stationen (Pizza, Pasta, Salat, Green Grill). Für München wird kein Speiseplan online veröffentlicht – der Wochen-PDF auf dave-b.com gehört zum Standort Berlin. Ersetzt das frühere Aramark-Restaurant.",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     },
     {
       "id": "paulaner",
@@ -199,7 +199,7 @@
         "2026-11-23"
       ],
       "status": "error: kein Wochenplan für diese oder nächste Woche gefunden",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     },
     {
       "id": "losteria",
@@ -213,7 +213,7 @@
       "emoji": "🍕",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -228,7 +228,7 @@
       "emoji": "🍝",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -244,7 +244,7 @@
       "emoji": "🍔",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-09T09:49:10+00:00",
+      "checkedAt": "2026-12-10T09:57:48+00:00",
       "kind": "static"
     },
     {
@@ -261,7 +261,7 @@
       "emoji": "🎄",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-09T09:49:10+00:00"
+      "checkedAt": "2026-12-10T09:57:48+00:00"
     }
   ]
 }

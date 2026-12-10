@@ -1,7 +1,7 @@
 {
   "week": {
     "from": "2026-12-07",
-    "to": "2026-12-10"
+    "to": "2026-12-16"
   },
   "notes": [
     "Frische Salate selbst gestalten 100gr./ 1,31 €",
@@ -9,83 +9,6 @@
     "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
   ],
   "days": [
-    {
-      "date": "2026-12-08",
-      "weekday": "Dienstag",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "WALLER \"Tafelspitz\"",
-          "description": "Im Wurzelsud gedünstetes Wallerfilet mit frischen Meerrettich",
-          "price": "6,20 €",
-          "tags": [
-            "rind"
-          ],
-          "allergens": [
-            "g",
-            "i"
-          ]
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Butterkartoffeln",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [],
-          "allergens": [
-            "g"
-          ],
-          "unknown": true
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Grünkohl-Pasta mit Salsiccia",
-          "description": "Italienische Pasta mit würziger Salsiccia, zartem Grünkohl, Knoblauch, Chili und frischem Zitronenabrieb, verfeinert mit Parmesan.",
-          "price": "6,50 €",
-          "tags": [],
-          "allergens": [
-            "a",
-            "g",
-            "i"
-          ],
-          "unknown": true
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Levante Bowl",
-          "description": "Zitronen Harissa Bulgur mit Minze, Ofen Kürbis, eingelegtes Rotkraut, weißer Bohnenhummus, Falafel und Orangen Tahini Dressing",
-          "price": "7,00 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "a",
-            "k"
-          ]
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Gerösteter Blumenkohl mit Brotgewürzen",
-          "description": "Im Ofen gerösteter Blumenkohl mit Kümmel, Fenchel und Koriander, dazu geschmorte Schalotten, süße Datteln und frische Petersilie. Serviert mit Getreidereis",
-          "price": "6,00 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "a"
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-09",
       "weekday": "Mittwoch",
@@ -236,13 +159,286 @@
         },
         {
           "category": "Vegetarische / Vegane Oase",
-          "name": "Cremiger Kürbis-Linsen-Topf",
-          "description": "Aromatischer Eintopf aus Kürbis und Linsen mit Kokosmilch, Ingwer und frischer Limette, abgerundet mit gerösteten Kernen.",
+          "name": "Cremiger Buchweizen-Kürbis-Topf",
+          "description": "Aromatischer Eintopf aus Kürbis und Buchweizen sowie Gerste mit Kokosmilch, Ingwer und frischer Limette, abgerundet mit gerösteten Kernen.",
           "price": "5,00 €",
           "tags": [
             "vegan"
           ],
+          "allergens": [
+            "a",
+            "ac"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Lasagne Al Forno",
+          "description": "Italienische Lasagne mit kräftiger Bolognese aus gemischtem Hack, cremiger Béchamelsauce und goldbraun gratiniertem Käse.",
+          "price": "7,00 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g",
+            "i",
+            "l"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Hirschgulasch mit Glühweinjus",
+          "description": "Zart geschmortes Hirschfleisch mit Wacholder, Orangenschale, Preiselbeeren und einem Hauch Zimt.",
+          "price": "6,40 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "i",
+            "l"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Serviettenknödel",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Südtiroler Schlutzkrapfen",
+          "description": "Teigtaschen aus Hartweizengrieß und Vollkornmehl, Füllung mit Blattspinat und Hartkäse, geschwenkt in brauner Butter mit Grana Padano",
+          "price": "6,00 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Orientalischer Kichererbsen-Eintopf",
+          "description": "Aromatisch geschmorte Kichererbsen mit Aprikosen, Harissa, Tomaten, gerösteten Mandeln und frischen Kräutern.",
+          "price": "5,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "h",
+            "ha"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Gebratenes Lachsforellenfilet mit Cafe De Paris Butter",
+          "description": "Saftig gebratenes Filet von der Lachsforelle mit einer Cafe de Paris Butter serviert",
+          "price": "6,00 €",
+          "tags": [
+            "fisch",
+            "fleisch"
+          ],
           "allergens": []
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Cremiges Zitronen-Lauch-Risotto",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Gefüllter Festtagsbraten vom Schweinenacken",
+          "description": "Langsam gegarter Rollbraten mit einer winterlichen Füllung aus Maronen, Aprikosen, geschmorten Schalotten und Majoran, dazu kräftige Portweinjus.",
+          "price": "6,00 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "i",
+            "l"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Kartoffelknödel",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Allgäuer Käsespätzle",
+          "description": "Herzhafte Spätzle mit würzigem Bergkäse, geschmolzenen Zwiebeln, knusprigen Röstzwiebeln und frischem Schnittlauch.",
+          "price": "5,10 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Persischer Auberginen-Linsen-Topf",
+          "description": "Aromatisch geschmorte Auberginen und Linsen mit Sumach, Zitrone, Zimt und frischem Granatapfel, dazu duftender Safranreis.",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Schnitzel Wiener Art vom Schwein",
+          "description": "Goldbraun ausgebackenes Schweineschnitzel mit Zitrone und fruchtigen Preiselbeeren.",
+          "price": "5,90 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Bratkartoffeln",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Kalbsrahmbraten mit Estragon",
+          "description": "Zart geschmorter Kalbsbraten in einer feinen Rahmsauce mit Dijon-Senf und frischem Estragon.",
+          "price": "6,40 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "g",
+            "i",
+            "l"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Butterspätzle",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Türkischer Börek mit Kartoffeln & Feta",
+          "description": "Knusprig gebackener Yufkateig mit einer würzigen Füllung aus Kartoffeln, Feta, Petersilie und Pul Biber, dazu frischer Salat, Minzjoghurt und Granatapfelkerne.",
+          "price": "6,10 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Koreanische Gochujang-Reispfanne",
+          "description": "Würzige Reispfanne mit geröstetem Bio-Tofu, Shiitake, Karotten, Frühlingszwiebeln und geröstetem Sesam.",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a",
+            "f",
+            "k"
+          ]
         }
       ]
     }
@@ -293,5 +489,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-09T09:49:10+00:00"
+  "fetchedAt": "2026-12-10T09:57:48+00:00"
 }
