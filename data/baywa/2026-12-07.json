@@ -1,7 +1,7 @@
 {
   "week": {
     "from": "2026-12-07",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
   },
   "notes": [
     "Frische Salate selbst gestalten 100gr./ 1,31 €",
@@ -9,90 +9,6 @@
     "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
   ],
   "days": [
-    {
-      "date": "2026-12-09",
-      "weekday": "Mittwoch",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Schweineschnitzel in Cornflakes-Panade",
-          "description": "Frisch paniertes Schnitzel vom bayrischen Schwein in besonders knuspriger Cornflakes-Kruste, serviert mit fruchtigem Preiselbeer-Dip.",
-          "price": "6,00 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "\"freibad\" Pommes",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Grünkohl-Kartoffel-Auflauf",
-          "description": "Herzhafter Auflauf aus zartem Grünkohl und Kartoffeln, mit würzigem Bergkäse goldbraun überbacken. Dazu knusprige Röstzwiebeln und frischer Kräuterschmand.",
-          "price": "5,50 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "g",
-            "i"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Portugiesisches Piri-Piri-Maishendl",
-          "description": "Knusprig gebratene Maishendlkeule mit geräucherter Paprika, Chili, Knoblauch und frischer Zitrone",
-          "price": "5,50 €",
-          "tags": [
-            "fleisch"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Arroz de Tomate - portugiesischer Tomatenreis",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Thai-Kokos-Curry mit Tofu",
-          "description": "Aromatisches Thai-Curry mit buntem Gemüse, Bio-Tofu, Ingwer und duftenden asiatischen Gewürzen in cremiger Kokosmilch, dazu Jasminreis.",
-          "price": "6,50 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "f"
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-10",
       "weekday": "Donnerstag",
@@ -441,6 +357,101 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Winter Burger mit Bergkäse",
+          "description": "Saftiger Rindfleischburger mit würzigem Bergkäse, geschmorten Balsamico-Zwiebeln, frischem Rucola und hausgemachter Preiselbeer-Senf-Mayonnaise im Burgerbun.",
+          "price": "6,40 €",
+          "tags": [
+            "rind"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g",
+            "j"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Süsskartoffelpommes",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Festtagsbraten von der Rehkeule",
+          "description": "Zarte Rehkeule mit kräftiger Wacholder-Preiselbeer-Jus und glasierten Thymianäpfeln.",
+          "price": "6,20 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "i",
+            "l"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Maronen-Kartoffelpüree",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Show Cooking",
+          "name": "Südtiroler Rote-Bete-Knödel",
+          "description": "Auf cremigem Gorgonzolarahm mit gerösteten Walnüssen und frischem Rucola.",
+          "price": "5,80 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g",
+            "h",
+            "hc"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "No Butter Chicken",
+          "description": "Goldbraun geröstete Sojaschnetzel in einer cremigen Tomaten-Kokos-Sauce mit Garam Masala, Ingwer, Knoblauch und Bockshornkleeblättern, dazu duftender Basmatireis und frischer Koriander.",
+          "price": "6,20 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g",
+            "h",
+            "hd"
+          ]
+        }
+      ]
     }
   ],
   "weekly": [],
@@ -489,5 +500,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-10T09:57:48+00:00"
+  "fetchedAt": "2026-12-11T09:44:38+00:00"
 }
