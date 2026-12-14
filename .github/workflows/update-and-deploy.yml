@@ -4,10 +4,11 @@ on:
   push:
     branches: [main]
   schedule:
-    # Mo–Fr um 10:00 Uhr Münchner Zeit. GitHub-Cron läuft in UTC, daher zwei
-    # Termine (08:00 UTC = 10:00 Sommerzeit, 09:00 UTC = 10:00 Winterzeit);
-    # der Job prüft unten, welcher davon gerade 10 Uhr in München ist.
-    - cron: "0 8,9 * * 1-5"
+    # Mo–Fr ab 10:00 Uhr Münchner Zeit. GitHub-Cron läuft in UTC und startet
+    # geplante Läufe oft mit großer Verspätung. Deshalb mehrere Termine
+    # (08–11 UTC); der Job unten aktualisiert nur, wenn es in München
+    # mindestens 10 Uhr ist und heute ab 10 Uhr noch nicht aktualisiert wurde.
+    - cron: "0 8,9,10,11 * * 1-5"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +29,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-          sparse-checkout: scraper/feiertage.py
+          sparse-checkout: |
+            scraper/feiertage.py
+            data/index.json
+          sparse-checkout-cone-mode: false
       - id: check
         env:
           # Letzter Tag mit automatischer Aktualisierung (kurz vor Weihnachten).
@@ -44,11 +48,21 @@ jobs:
           elif [ "${{ github.event_name }}" = "schedule" ] && python3 scraper/feiertage.py "$today"; then
             echo "run=false" >> "$GITHUB_OUTPUT"
             echo "Feiertag in Bayern – Lauf übersprungen."
-          elif [ "${{ github.event_name }}" != "schedule" ] || [ "$hour" = "10" ]; then
+          elif [ "${{ github.event_name }}" != "schedule" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
-          else
+          elif [ "$((10#$hour))" -lt 10 ]; then
             echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Nicht 10 Uhr in München – dieser Termin wird übersprungen."
+            echo "Noch nicht 10 Uhr in München – dieser Termin wird übersprungen."
+          else
+            # schon heute ab 10 Uhr (München) aktualisiert? Dann nicht noch einmal.
+            last=$(python3 -c "import json,datetime,zoneinfo; d=datetime.datetime.fromisoformat(json.load(open('data/index.json'))['updatedAt']).astimezone(zoneinfo.ZoneInfo('Europe/Berlin')); print(d.strftime('%F %H'))" 2>/dev/null || echo "")
+            echo "Letzte Aktualisierung (München): ${last:-unbekannt}"
+            if [ "${last% *}" = "$today" ] && [ "$((10#${last#* }))" -ge 10 ]; then
+              echo "run=false" >> "$GITHUB_OUTPUT"
+              echo "Heute bereits aktualisiert – Lauf übersprungen."
+            else
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
   build:

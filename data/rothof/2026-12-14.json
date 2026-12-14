@@ -1,0 +1,170 @@
+{
+  "week": {
+    "from": "2026-12-14",
+    "to": "2026-12-18"
+  },
+  "notes": [
+    "Täglich von 11:30 – 14:30 Uhr",
+    "Zum Mitnehmen: Je € 12,90 und zu jedem Gericht gibt es eine süße Überraschung!",
+    "Für die Bestellung rufen Sie einfach an: 089 / 91 62 62"
+  ],
+  "days": [
+    {
+      "date": "2026-12-14",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Hirschgulasch an Butterspätzle",
+          "price": null,
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "A",
+            "D",
+            "l1"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "M",
+            "F"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Rigatoni in getrocknetem Tomaten-Ricotta-Pesto mit Nüssen und Beilagensalat",
+          "price": null,
+          "tags": [],
+          "allergens": [
+            "A",
+            "D",
+            "l1",
+            "K3",
+            "L"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "M",
+            "F"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Naturschnitzel vom Schwein in Bratensoße an Salzkartoffeln",
+          "price": null,
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "l1"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "M",
+            "F"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Käsespätzle mit Speck und Röstzwiebeln an Salat Bouquet",
+          "price": null,
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "A",
+            "D",
+            "l1",
+            "L"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "M",
+            "F"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Freitag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Gegrilltes Zanderfilet an gebratenem Gemüse und Kräuterreis",
+          "price": null,
+          "tags": [
+            "fisch",
+            "fleisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "M",
+            "F"
+          ]
+        }
+      ]
+    }
+  ],
+  "weekly": [],
+  "legend": {
+    "allergens": {}
+  },
+  "restaurant": "rothof",
+  "fetchedAt": "2026-12-14T15:40:20+00:00"
+}
