@@ -281,7 +281,9 @@
           "category": "Essen III",
           "name": "Backfisch / Seelachs / Kartoffel Radieserlsalat / Remouladensauce",
           "price": "9,00 €",
-          "tags": [],
+          "tags": [
+            "fisch"
+          ],
           "allergens": [
             "a1",
             "c",
@@ -354,5 +356,5 @@
     }
   },
   "restaurant": "stmuv",
-  "fetchedAt": "2026-12-14T15:41:59+00:00"
+  "fetchedAt": "2026-12-14T15:59:09+00:00"
 }

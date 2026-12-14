@@ -1,7 +1,7 @@
 {
   "week": {
-    "from": "2026-11-23",
-    "to": "2026-11-27"
+    "from": "2026-12-14",
+    "to": "2026-12-18"
   },
   "notes": [
     "Business Lunch: täglich ein Tagesgericht oder ein Gericht aus der vegetarischen Auswahl",
@@ -9,13 +9,13 @@
   ],
   "days": [
     {
-      "date": "2026-11-23",
+      "date": "2026-12-14",
       "weekday": "Montag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Penne in Tomatensauce",
-          "description": "Putenstreifen, Burrata",
+          "name": "Westin Bowl",
+          "description": "mit Putenstreifen",
           "price": "16,50 € / 18,50 €",
           "tags": [
             "geflügel"
@@ -65,16 +65,16 @@
       ]
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-15",
       "weekday": "Dienstag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Abgebräunter Leberkas",
-          "description": "Kartoffel-Radieschensalat · Spiegelei",
+          "name": "Hähnchengeschnetzeltes",
+          "description": "Champignons im Rahm, Spätzle",
           "price": "16,50 € / 18,50 €",
           "tags": [
-            "schwein"
+            "geflügel"
           ],
           "allergens": []
         },
@@ -121,69 +121,13 @@
       ]
     },
     {
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "weekday": "Mittwoch",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Steaks vom Schweinerücken",
-          "description": "Grüne Bohnen · Butterspätzle",
-          "price": "16,50 € / 18,50 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Salat Ziege",
-          "description": "Ziegenkäse, Zupfsalate, Apfel, Granatapfel, Walnüsse, Gurke, Kirschtomaten, Preiselbeeren",
-          "price": "16,50 € / 18,50 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Veganes Gemüse Curry",
-          "description": "Kokosmilch, Wok Gemüse, Basmati Reis",
-          "price": "16,50 € / 18,50 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Käsespätzle",
-          "description": "Bergkäse, Röstzwiebel",
-          "price": "16,50 € / 18,50 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Spinatknödel",
-          "description": "Schnittlauchrahm, Wurzelgemüse, Champignons",
-          "price": "16,50 € / 18,50 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": []
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "weekday": "Donnerstag",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Kartoffelcremesuppe",
-          "description": "Wienern und gerösteten Malzbrot",
+          "name": "Geschmorte Kalbsbacken",
+          "description": "Rotweinjus, glasierte Karotten, Kartoffelgratin",
           "price": "16,50 € / 18,50 €",
           "tags": [
             "fleisch"
@@ -233,15 +177,73 @@
       ]
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-17",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Entenkeule",
+          "description": "Orangensauce, Kartoffelködel und Blaukraut",
+          "price": "16,50 € / 18,50 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Salat Ziege",
+          "description": "Ziegenkäse, Zupfsalate, Apfel, Granatapfel, Walnüsse, Gurke, Kirschtomaten, Preiselbeeren",
+          "price": "16,50 € / 18,50 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Veganes Gemüse Curry",
+          "description": "Kokosmilch, Wok Gemüse, Basmati Reis",
+          "price": "16,50 € / 18,50 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Käsespätzle",
+          "description": "Bergkäse, Röstzwiebel",
+          "price": "16,50 € / 18,50 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Spinatknödel",
+          "description": "Schnittlauchrahm, Wurzelgemüse, Champignons",
+          "price": "16,50 € / 18,50 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
       "weekday": "Freitag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Kürbis Ravioli",
-          "description": "Kürbiscremepesto",
+          "name": "Spaghetti Aioli mit Scampi",
+          "description": "",
           "price": "16,50 € / 18,50 €",
-          "tags": [],
+          "tags": [
+            "fisch"
+          ],
           "allergens": []
         },
         {
@@ -291,7 +293,7 @@
   "legend": {
     "allergens": {}
   },
-  "sourceUrl": "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/kw48-26-1.pdf",
+  "sourceUrl": "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/de-business-lunch-14-12-18-12-2026.pdf",
   "restaurant": "paulaner",
-  "fetchedAt": "2026-11-25T13:08:46+00:00"
+  "fetchedAt": "2026-12-14T15:59:09+00:00"
 }

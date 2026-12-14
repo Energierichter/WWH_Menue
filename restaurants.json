@@ -157,7 +157,10 @@
     "parser": "paulaner_pdf",
     "color": "#1f3a68",
     "emoji": "🍺",
-    "url_template": "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/kw{kw}-{yy}-{n}.pdf"
+    "url_templates": [
+      "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/de-business-lunch-{d1}-{m1}-{d2}-{m2}-{yyyy}.pdf",
+      "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/kw{kw}-{yy}-{n}.pdf"
+    ]
   },
   {
     "id": "losteria",

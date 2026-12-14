@@ -40,15 +40,30 @@ def fetch_bytes(url: str) -> bytes:
     return r.content
 
 
-def week_urls(template: str, monday):
-    """Mögliche URLs für eine Woche, z. B. Vorlage '.../kw{kw}-{yy}-{n}.pdf'."""
+def week_urls(templates, monday):
+    """Mögliche URLs für eine Woche.
+
+    Platzhalter: {kw} Kalenderwoche, {yy} Jahr zweistellig, {n} laufende Nummer,
+    {d1}/{m1} Tag/Monat Montag, {d2}/{m2} Tag/Monat letzter Tag (Fr, bei
+    Feiertagswochen auch Do/Mi), {yyyy} Jahr.
+    """
+    from datetime import timedelta
+    if isinstance(templates, str):
+        templates = [templates]
     iso = monday.isocalendar()
     seen = []
-    for kw in (str(iso.week), f"{iso.week:02d}"):
-        for n in (1, 2, 3):
-            u = template.format(kw=kw, yy=f"{iso.year % 100:02d}", n=n)
-            if u not in seen:
-                seen.append(u)
+    for template in templates:
+        for kw in (str(iso.week), f"{iso.week:02d}"):
+            for n in (1, 2, 3):
+                for end_off in (4, 3, 2):
+                    end = monday + timedelta(days=end_off)
+                    for pad in (True, False):
+                        f = (lambda x: f"{x:02d}") if pad else str
+                        u = template.format(kw=kw, yy=f"{iso.year % 100:02d}", n=n,
+                                            d1=f(monday.day), m1=f(monday.month),
+                                            d2=f(end.day), m2=f(end.month), yyyy=end.year)
+                        if u not in seen:
+                            seen.append(u)
     return seen
 
 
@@ -59,7 +74,7 @@ def fetch_weekly(r, parser, out_dir, now):
     monday = today - timedelta(days=today.weekday())
     got = []
     for start in (monday, monday + timedelta(days=7)):
-        for url in week_urls(r["url_template"], start):
+        for url in week_urls(r.get("url_templates") or r["url_template"], start):
             try:
                 data = fetch_bytes(url)
             except Exception:
@@ -122,7 +137,7 @@ def main():
             if parser == "squarespace_images":
                 kind = "images"
             try:
-                if r.get("url_template"):
+                if r.get("url_templates") or r.get("url_template"):
                     # Wochen-PDF mit Kalenderwoche im Namen: aktuelle und nächste Woche versuchen
                     got = fetch_weekly(r, parser, out_dir, now)
                     if not got:

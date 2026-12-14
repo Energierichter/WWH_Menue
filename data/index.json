@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:41:59+00:00",
+  "updatedAt": "2026-12-14T15:59:09+00:00",
   "restaurants": [
     {
       "id": "stmuv",
@@ -18,7 +18,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     },
     {
       "id": "baywa",
@@ -37,7 +37,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     },
     {
       "id": "foehn",
@@ -58,7 +58,7 @@
         "2026-11-16"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "images"
     },
     {
@@ -80,7 +80,7 @@
         "2026-11-16"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     },
     {
       "id": "cedar-lounge",
@@ -94,7 +94,7 @@
       "emoji": "🌲",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -110,7 +110,7 @@
       "emoji": "🍛",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -124,7 +124,7 @@
       "emoji": "🥐",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -140,7 +140,7 @@
       "emoji": "🥖",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     },
     {
       "id": "030-kebap",
@@ -154,7 +154,7 @@
       "emoji": "🥙",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -169,7 +169,7 @@
       "emoji": "🥢",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -185,7 +185,7 @@
       "info": "Wechselndes Angebot an mehreren Stationen (Pizza, Pasta, Salat, Green Grill). Für München wird kein Speiseplan online veröffentlicht – der Wochen-PDF auf dave-b.com gehört zum Standort Berlin. Ersetzt das frühere Aramark-Restaurant.",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     },
     {
       "id": "paulaner",
@@ -198,12 +198,16 @@
       "url": "https://www.marriott.com/de/hotels/mucwi-the-westin-grand-munich/dining/",
       "color": "#1f3a68",
       "emoji": "🍺",
-      "url_template": "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/kw{kw}-{yy}-{n}.pdf",
+      "url_templates": [
+        "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/de-business-lunch-{d1}-{m1}-{d2}-{m2}-{yyyy}.pdf",
+        "https://mds-assets.marriott.com/cms-platform-for-marriott/mucwi-arabellapark-dining/kw{kw}-{yy}-{n}.pdf"
+      ],
       "weeks": [
+        "2026-12-14",
         "2026-11-23"
       ],
-      "status": "error: kein Wochenplan für diese oder nächste Woche gefunden",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "status": "ok",
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     },
     {
       "id": "losteria",
@@ -217,7 +221,7 @@
       "emoji": "🍕",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -232,7 +236,7 @@
       "emoji": "🍝",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -248,7 +252,7 @@
       "emoji": "🍔",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-14T15:41:59+00:00",
+      "checkedAt": "2026-12-14T15:59:09+00:00",
       "kind": "static"
     },
     {
@@ -265,7 +269,7 @@
       "emoji": "🎄",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-14T15:41:59+00:00"
+      "checkedAt": "2026-12-14T15:59:09+00:00"
     }
   ]
 }

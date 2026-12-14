@@ -120,6 +120,10 @@ def parse(html: str, base_url: str = "", options=None) -> dict:
             tags = _tags_from(cell, raw)
             name = _clean(re.sub(r"\*(vegan|vegetarisch)\*", "", raw, flags=re.I))
             name, inline_price = _split_name_price(name)
+            if not tags:
+                # kein Symbol auf der Seite: Fleisch/Fisch über Stichwörter erkennen
+                from .rothof import _tags as _kw_tags
+                tags = _kw_tags(name, False)
             price = inline_price
             if not price:
                 # soup has its own price line inside the cell

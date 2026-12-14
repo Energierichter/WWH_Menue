@@ -19,7 +19,8 @@ ALLERGEN_RE = re.compile(r"\(([A-Za-z0-9 ,]+)\)\s*$")
 # keyword -> tag; only clear cases, so filters stay trustworthy
 KEYWORDS = [
     ("vegan", ["vegan"]),
-    ("fisch", ["fisch", "lachs", "scholle", "forelle", "zander", "garnele", "thunfisch", "dorade", "kabeljau"]),
+    ("fisch", ["fisch", "lachs", "scholle", "forelle", "zander", "garnele", "thunfisch", "dorade", "kabeljau",
+               "scampi", "meeresfrücht", "muschel", "tintenfisch", "calamar", "shrimp", "seelachs"]),
     ("geflügel", ["hähnchen", "hühn", "huhn", "pute", "geflügel", "chicken", "ente"]),
     ("rind", ["rind", "beef", "tafelspitz"]),
     ("schwein", ["schwein", "speck", "schinken", "leberkäs", "leberkas", "spanferkel", "salami"]),

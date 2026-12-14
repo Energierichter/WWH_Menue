@@ -49,6 +49,11 @@ def _text(line):
 
 
 def week_from_url(url):
+    # neues Schema: de-business-lunch-14-12-18-12-2026.pdf (Montag bis Freitag)
+    m = re.search(r"(\d{1,2})-(\d{1,2})-\d{1,2}-\d{1,2}-(\d{4})", url)
+    if m:
+        return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    # altes Schema: kw48-26-1.pdf
     m = re.search(r"kw(\d{1,2})-(\d{2})", url)
     if not m:
         return None
@@ -79,8 +84,14 @@ def parse(data, url: str = "", options=None) -> dict:
                and not CODE_RE.match(w["t"])]
         lines = [t for t in (_text(l) for l in _lines(box)) if t]
         if lines:
+            desc = ""
+            for t in lines[1:]:
+                # line ending in a lowercase word (e.g. "glasierte") continues on the next line
+                last = desc.split()[-1] if desc else ""
+                sep = "" if not desc else (" " if last[:1].islower() and last not in ("und", "oder") else ", ")
+                desc += sep + t
             daily[h["t"]] = {"category": "Tagesgericht", "name": lines[0],
-                             "description": " · ".join(lines[1:]), "price": None,
+                             "description": desc, "price": None,
                              "tags": _tags(" ".join(lines), False), "allergens": []}
 
     # vegetarian selection (two columns, valid every day)
