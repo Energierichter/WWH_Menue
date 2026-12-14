@@ -1,16 +1,16 @@
 {
   "kind": "images",
   "week": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "notes": [],
   "days": [],
   "weekly": [],
   "images": [
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/d8f8376a-3596-4669-8480-d5e95362854f/image.jpg?format=1500w",
-      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/d8f8376a-3596-4669-8480-d5e95362854f/image.jpg?format=750w",
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/32adcb5b-9596-4e49-8763-f0d0c5e0c86f/image.jpg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/32adcb5b-9596-4e49-8763-f0d0c5e0c86f/image.jpg?format=750w",
       "section": "Tagesmenü",
       "alt": "Tagesmenü"
     },
@@ -27,10 +27,16 @@
       "alt": "Pinsa & Salat zum Mitnehmen"
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/8d2a15ef-d027-44ab-b9c4-364b728463f0/image.jpg?format=1500w",
-      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/8d2a15ef-d027-44ab-b9c4-364b728463f0/image.jpg?format=750w",
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/041e45ca-ad44-4003-9704-b30051f840c6/image.jpg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/041e45ca-ad44-4003-9704-b30051f840c6/image.jpg?format=750w",
       "section": "Mittagsmenü",
       "alt": "Mittagsmenü"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/8a7fefaf-3401-49a5-b990-5a9d47c9080b/image.jpg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/8a7fefaf-3401-49a5-b990-5a9d47c9080b/image.jpg?format=750w",
+      "section": "Speciale",
+      "alt": "Speciale"
     },
     {
       "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/80aea8d6-2b63-457b-b62e-37eda2841902/IMG_4293.jpeg?format=1500w",
@@ -43,7 +49,7 @@
     "allergens": {}
   },
   "restaurant": "foehn",
-  "fetchedAt": "2026-12-11T09:44:38+00:00",
+  "fetchedAt": "2026-12-14T15:41:59+00:00",
   "daily": {
     "date": "2026-11-24",
     "source": "Foto der Tafel vor Ort",

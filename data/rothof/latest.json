@@ -1,7 +1,7 @@
 {
   "week": {
-    "from": "2026-12-07",
-    "to": "2026-12-11"
+    "from": "2026-12-14",
+    "to": "2026-12-18"
   },
   "notes": [
     "Täglich von 11:30 – 14:30 Uhr",
@@ -10,149 +10,152 @@
   ],
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "weekday": "Montag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Gegrilltes Rindersteak in Rotweinsoße an Bratkartoffeln und Salat Bouquet",
+          "name": "Hirschgulasch an Butterspätzle",
           "price": null,
           "tags": [
-            "rind"
+            "fleisch"
           ],
           "allergens": [
-            "L"
+            "A",
+            "D",
+            "l1"
           ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "D",
-            "l1",
-            "L"
+            "M",
+            "F"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "weekday": "Dienstag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Safranrisotto mit Hähnchenstreifen und Beilagensalat",
+          "name": "Rigatoni in getrocknetem Tomaten-Ricotta-Pesto mit Nüssen und Beilagensalat",
           "price": null,
-          "tags": [
-            "geflügel"
-          ],
+          "tags": [],
           "allergens": [
+            "A",
             "D",
+            "l1",
+            "K3",
             "L"
           ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "D",
-            "l1",
-            "L"
+            "M",
+            "F"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "weekday": "Mittwoch",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Schweinebraten in Dunkelbiersoße an Blaukraut und Kartoffelknödel",
+          "name": "Naturschnitzel vom Schwein in Bratensoße an Salzkartoffeln",
           "price": null,
           "tags": [
             "schwein"
           ],
-          "allergens": []
+          "allergens": [
+            "l1"
+          ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "D",
-            "l1",
-            "L"
+            "M",
+            "F"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "weekday": "Donnerstag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Curryhähnchen mit Gemüse an Basmatireis nach indischer Art",
+          "name": "Käsespätzle mit Speck und Röstzwiebeln an Salat Bouquet",
           "price": null,
           "tags": [
-            "geflügel"
+            "schwein"
           ],
-          "allergens": []
+          "allergens": [
+            "A",
+            "D",
+            "l1",
+            "L"
+          ]
         },
         {
           "category": "Vegetarisch",
-          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "D",
-            "l1",
-            "L"
+            "M",
+            "F"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "weekday": "Freitag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Linguine mit Garnelen und Kirschtomaten, Lauch und Zucchini",
+          "name": "Gegrilltes Zanderfilet an gebratenem Gemüse und Kräuterreis",
           "price": null,
           "tags": [
-            "fisch"
+            "fisch",
+            "fleisch"
           ],
-          "allergens": [
-            "l1",
-            "C"
-          ]
+          "allergens": []
         },
         {
           "category": "Vegetarisch",
-          "name": "Casarecce Arrabiata mit Burrata und Beilagensalat",
+          "name": "Gebratener Tofu mit Gemüse und Hummus",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
           "allergens": [
-            "D",
-            "l1",
-            "L"
+            "M",
+            "F"
           ]
         }
       ]
@@ -163,5 +166,5 @@
     "allergens": {}
   },
   "restaurant": "rothof",
-  "fetchedAt": "2026-12-11T09:44:38+00:00"
+  "fetchedAt": "2026-12-14T15:41:59+00:00"
 }

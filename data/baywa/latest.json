@@ -1,6 +1,6 @@
 {
   "week": {
-    "from": "2026-12-07",
+    "from": "2026-12-14",
     "to": "2026-12-17"
   },
   "notes": [
@@ -9,85 +9,6 @@
     "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
   ],
   "days": [
-    {
-      "date": "2026-12-10",
-      "weekday": "Donnerstag",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Ofenfrischer Leberkäse mit Rahmspinat",
-          "description": "Saftiger, ofenfrischer Leberkäse mit cremigem Rahmspinat, fein abgeschmeckt mit Muskat.",
-          "price": "5,00 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Bratkartoffeln",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Asiatische Grünkohl-Bowl mit Miso-Hähnchen Streifen",
-          "description": "Mit Miso glasierte Hähnchenstreifen auf aromatischem Sushi-Reis, dazu Sesam-Teriyaki-Grünkohl, fruchtige Granatapfelkerne und gerösteter Sesam.",
-          "price": "7,20 €",
-          "tags": [
-            "geflügel"
-          ],
-          "allergens": [
-            "f",
-            "k"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Winter Shakshuka",
-          "description": "Aromatisch geschmortes Wintergemüse in einer würzigen Tomaten-Paprika-Sauce mit Kreuzkümmel, Harissa und orientalischen Gewürzen. Dazu gebackenes Ei, Feta und frische Kräuter sowie Brot zum Dippen",
-          "price": "5,90 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Cremiger Buchweizen-Kürbis-Topf",
-          "description": "Aromatischer Eintopf aus Kürbis und Buchweizen sowie Gerste mit Kokosmilch, Ingwer und frischer Limette, abgerundet mit gerösteten Kernen.",
-          "price": "5,00 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "a",
-            "ac"
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "weekday": "Montag",
@@ -500,5 +421,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-11T09:44:38+00:00"
+  "fetchedAt": "2026-12-14T15:41:59+00:00"
 }
