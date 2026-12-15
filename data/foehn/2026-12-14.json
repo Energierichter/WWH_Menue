@@ -9,8 +9,8 @@
   "weekly": [],
   "images": [
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/32adcb5b-9596-4e49-8763-f0d0c5e0c86f/image.jpg?format=1500w",
-      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/32adcb5b-9596-4e49-8763-f0d0c5e0c86f/image.jpg?format=750w",
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/ec30f22d-7e11-44c9-aa81-03b18f68d454/image.jpg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/ec30f22d-7e11-44c9-aa81-03b18f68d454/image.jpg?format=750w",
       "section": "Tagesmenü",
       "alt": "Tagesmenü"
     },
@@ -49,7 +49,7 @@
     "allergens": {}
   },
   "restaurant": "foehn",
-  "fetchedAt": "2026-12-14T15:59:59+00:00",
+  "fetchedAt": "2026-12-15T09:51:53+00:00",
   "daily": {
     "date": "2026-11-24",
     "source": "Foto der Tafel vor Ort",

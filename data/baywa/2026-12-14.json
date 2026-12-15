@@ -1,7 +1,7 @@
 {
   "week": {
     "from": "2026-12-14",
-    "to": "2026-12-17"
+    "to": "2026-12-21"
   },
   "notes": [
     "Frische Salate selbst gestalten 100gr./ 1,31 €",
@@ -373,6 +373,77 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Thai Chicken Panang Curry",
+          "description": "Saftiges Hähnchen in einer cremigen roten Kokos-Curry-Sauce mit Paprika, Kaffirlimettenblättern und Thai-Basilikum.",
+          "price": "6,20 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "f",
+            "i",
+            "k"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Jasminreis",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Italienische Salsiccia",
+          "description": "Gebratene italienische Fenchelbratwurst auf einem kräftigen Tomaten-Zwiebel-Sugo mit Rosmarin.",
+          "price": "6,00 €",
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Mediterranes Kartoffelpüree",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Indisches Chana Saag",
+          "description": "Aromatisches Kichererbsen-Spinat-Curry mit Ingwer, Kreuzkümmel, Garam Masala und frischem Koriander, dazu Basmatireis.",
+          "price": "5,80 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        }
+      ]
     }
   ],
   "weekly": [],
@@ -421,5 +492,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-14T15:59:59+00:00"
+  "fetchedAt": "2026-12-15T09:51:53+00:00"
 }
