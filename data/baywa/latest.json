@@ -1,7 +1,7 @@
 {
   "week": {
     "from": "2026-12-14",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
   "notes": [
     "Frische Salate selbst gestalten 100gr./ 1,31 €",
@@ -9,91 +9,6 @@
     "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
   ],
   "days": [
-    {
-      "date": "2026-12-14",
-      "weekday": "Montag",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Lasagne Al Forno",
-          "description": "Italienische Lasagne mit kräftiger Bolognese aus gemischtem Hack, cremiger Béchamelsauce und goldbraun gratiniertem Käse.",
-          "price": "7,00 €",
-          "tags": [
-            "fleisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g",
-            "i",
-            "l"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Hirschgulasch mit Glühweinjus",
-          "description": "Zart geschmortes Hirschfleisch mit Wacholder, Orangenschale, Preiselbeeren und einem Hauch Zimt.",
-          "price": "6,40 €",
-          "tags": [
-            "fleisch"
-          ],
-          "allergens": [
-            "i",
-            "l"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Serviettenknödel",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Südtiroler Schlutzkrapfen",
-          "description": "Teigtaschen aus Hartweizengrieß und Vollkornmehl, Füllung mit Blattspinat und Hartkäse, geschwenkt in brauner Butter mit Grana Padano",
-          "price": "6,00 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Orientalischer Kichererbsen-Eintopf",
-          "description": "Aromatisch geschmorte Kichererbsen mit Aprikosen, Harissa, Tomaten, gerösteten Mandeln und frischen Kräutern.",
-          "price": "5,00 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "h",
-            "ha"
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-15",
       "weekday": "Dienstag",
@@ -444,6 +359,79 @@
           "allergens": []
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Gebratenes Msc - Seelachsfilet",
+          "description": "Mit einer feinen Meerrettich-Senf-Sauce und frischem Dill.",
+          "price": "6,00 €",
+          "tags": [
+            "fisch",
+            "fleisch"
+          ],
+          "allergens": [
+            "d",
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Petersilienkartoffeln",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Griechisches Hähnchen-Souvlaki",
+          "description": "Mit Zitrone, Knoblauch und Oregano mariniertes Hähnchenoberkeulen Steak, dazu cremiges Tzatziki und rote Zwiebeln.",
+          "price": "6,30 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Wochenaktion",
+          "name": "Tomatenreis",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Äthiopisches Misir Wot",
+          "description": "Würzig geschmorte rote Linsen mit Berbere-Gewürzen, Tomaten, Ingwer und Knoblauch, dazu geröstetes Gemüse und Fladenbrot.",
+          "price": "5,50 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": []
+        }
+      ]
     }
   ],
   "weekly": [],
@@ -492,5 +480,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-15T09:51:53+00:00"
+  "fetchedAt": "2026-12-16T09:43:27+00:00"
 }
