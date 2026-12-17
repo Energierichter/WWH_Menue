@@ -9,8 +9,8 @@
   "weekly": [],
   "images": [
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/ec30f22d-7e11-44c9-aa81-03b18f68d454/image.jpg?format=1500w",
-      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/ec30f22d-7e11-44c9-aa81-03b18f68d454/image.jpg?format=750w",
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/e4b0af1b-16a5-438d-aed8-36fff47a6bb7/image.jpg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/e4b0af1b-16a5-438d-aed8-36fff47a6bb7/image.jpg?format=750w",
       "section": "Tagesmenü",
       "alt": "Tagesmenü"
     },
@@ -27,8 +27,8 @@
       "alt": "Pinsa & Salat zum Mitnehmen"
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/d3b5de71-00b9-4604-a547-467a5c0989ea/IMG_4492.jpeg?format=1500w",
-      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/d3b5de71-00b9-4604-a547-467a5c0989ea/IMG_4492.jpeg?format=750w",
+      "src": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/79800d27-c904-4b56-975d-3892eec98c5f/IMG_4494.jpeg?format=1500w",
+      "thumb": "https://images.squarespace-cdn.com/content/v1/55782cc7e4b09aee00dd1445/79800d27-c904-4b56-975d-3892eec98c5f/IMG_4494.jpeg?format=750w",
       "section": "Mittagsmenü",
       "alt": "Mittagsmenü"
     },
@@ -49,7 +49,7 @@
     "allergens": {}
   },
   "restaurant": "foehn",
-  "fetchedAt": "2026-12-16T09:43:27+00:00",
+  "fetchedAt": "2026-12-17T09:39:10+00:00",
   "daily": {
     "date": "2026-11-24",
     "source": "Foto der Tafel vor Ort",

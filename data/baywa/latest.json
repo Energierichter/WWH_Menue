@@ -1,7 +1,7 @@
 {
   "week": {
     "from": "2026-12-14",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "notes": [
     "Frische Salate selbst gestalten 100gr./ 1,31 €",
@@ -9,94 +9,6 @@
     "Pudding, Creme-Dessert, Joghurt- oder Quarkspeise für € 1,90"
   ],
   "days": [
-    {
-      "date": "2026-12-15",
-      "weekday": "Dienstag",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Gebratenes Lachsforellenfilet mit Cafe De Paris Butter",
-          "description": "Saftig gebratenes Filet von der Lachsforelle mit einer Cafe de Paris Butter serviert",
-          "price": "6,00 €",
-          "tags": [
-            "fisch",
-            "fleisch"
-          ],
-          "allergens": []
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Cremiges Zitronen-Lauch-Risotto",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Gefüllter Festtagsbraten vom Schweinenacken",
-          "description": "Langsam gegarter Rollbraten mit einer winterlichen Füllung aus Maronen, Aprikosen, geschmorten Schalotten und Majoran, dazu kräftige Portweinjus.",
-          "price": "6,00 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "i",
-            "l"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Kartoffelknödel",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Allgäuer Käsespätzle",
-          "description": "Herzhafte Spätzle mit würzigem Bergkäse, geschmolzenen Zwiebeln, knusprigen Röstzwiebeln und frischem Schnittlauch.",
-          "price": "5,10 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Persischer Auberginen-Linsen-Topf",
-          "description": "Aromatisch geschmorte Auberginen und Linsen mit Sumach, Zitrone, Zimt und frischem Granatapfel, dazu duftender Safranreis.",
-          "price": "5,90 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": []
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "weekday": "Mittwoch",
@@ -432,6 +344,60 @@
           "allergens": []
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Suppentopf",
+          "name": "Tagessuppe",
+          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
+          "price": "1,39 €",
+          "tags": [],
+          "allergens": [],
+          "unknown": true
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Schnitzel Wiener Art",
+          "description": "Saftig gebackenes Schnitzel vom Schwein mit Zitrone und Preiselbeeren",
+          "price": "6,00 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "category": "Genuss & Leben",
+          "name": "Kartoffelsalat mit Feldsalat",
+          "description": "",
+          "price": "1,60 €",
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": [
+            "g"
+          ]
+        },
+        {
+          "category": "Vegetarische / Vegane Oase",
+          "name": "Veganes Pilz Stroganoff",
+          "description": "Kräftig gebratene Egerlinge und Champignons in einer cremigen Sauce mit Essiggurke und Sojaschnetzel. Serviert mit Basmati Reis",
+          "price": "6,00 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "f",
+            "i"
+          ]
+        }
+      ]
     }
   ],
   "weekly": [],
@@ -480,5 +446,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-16T09:43:27+00:00"
+  "fetchedAt": "2026-12-17T09:39:10+00:00"
 }
