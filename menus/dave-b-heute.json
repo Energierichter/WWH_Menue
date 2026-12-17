@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-17",
+  "source": "Foto des Bildschirms vor Ort",
+  "photo": "assets/menus/dave-b-2026-12-17.jpg",
+  "title": "Heute bei Dave B.",
+  "notes": [
+    "Pasta ist am Donnerstag geschlossen"
+  ],
+  "legend": {
+    "2": "mit Konservierungsstoff",
+    "3": "mit Antioxidationsmittel",
+    "9": "geschwärzt",
+    "aw": "Glutenhaltiges Getreide",
+    "uw": "Weizen/Weizenerzeugnisse",
+    "ay": "Soja",
+    "am": "Milch/Milcherzeugnisse"
+  },
+  "dishes": [
+    {
+      "category": "Pizza",
+      "name": "Pizza al Gusto",
+      "description": "Pizza nach Ihrem Geschmack",
+      "price": "10,99 €",
+      "tags": [
+        "schwein"
+      ],
+      "allergens": [
+        "2",
+        "3",
+        "9",
+        "aw",
+        "uw",
+        "ay",
+        "am"
+      ]
+    },
+    {
+      "category": "OMG",
+      "name": "Jordanisches Maklube",
+      "description": "Hähnchen, Blumenkohl, Reis, Joghurt-Knoblauch-Sauce",
+      "price": "10,80 €",
+      "tags": [
+        "geflügel"
+      ],
+      "allergens": []
+    },
+    {
+      "category": "InGreen",
+      "name": "Herbstpfanne",
+      "description": "Drillinge, Rosenkohl, Möhren, Pilze, rote Zwiebeln, Dip",
+      "price": "9,90 €",
+      "tags": [
+        "vegan"
+      ],
+      "allergens": []
+    },
+    {
+      "category": "Dessert",
+      "name": "Bananenjoghurt",
+      "description": "",
+      "price": "2,10 €",
+      "tags": [
+        "vegetarisch"
+      ],
+      "allergens": [
+        "am"
+      ]
+    }
+  ]
+}

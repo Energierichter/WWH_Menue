@@ -117,6 +117,14 @@ def main():
 
         if not parser:
             status = "info"
+            daily_file = ROOT / "menus" / f"{rid}-heute.json"
+            if daily_file.exists():
+                out_dir.mkdir(parents=True, exist_ok=True)
+                (out_dir / "latest.json").write_text(json.dumps(
+                    {"kind": "info", "restaurant": rid,
+                     "daily": json.loads(daily_file.read_text(encoding="utf-8"))},
+                    ensure_ascii=False, indent=2), encoding="utf-8")
+                kind = "info-daily"
         elif parser == "static":
             # feste Karte, von Hand gepflegt in menus/<id>.json (z. B. nach Foto)
             kind = "static"

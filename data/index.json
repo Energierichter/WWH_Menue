@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:39:10+00:00",
+  "updatedAt": "2026-12-17T10:31:40+00:00",
   "restaurants": [
     {
       "id": "stmuv",
@@ -18,7 +18,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00"
     },
     {
       "id": "baywa",
@@ -37,7 +37,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00"
     },
     {
       "id": "foehn",
@@ -58,7 +58,7 @@
         "2026-11-16"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "images"
     },
     {
@@ -80,7 +80,7 @@
         "2026-11-16"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00"
     },
     {
       "id": "cedar-lounge",
@@ -94,7 +94,7 @@
       "emoji": "🌲",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -110,7 +110,7 @@
       "emoji": "🍛",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -124,7 +124,7 @@
       "emoji": "🥐",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -140,7 +140,7 @@
       "emoji": "🥖",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00"
     },
     {
       "id": "030-kebap",
@@ -154,7 +154,7 @@
       "emoji": "🥙",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -169,7 +169,7 @@
       "emoji": "🥢",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -182,10 +182,11 @@
       "photo": "assets/menus/dave-b.jpg",
       "color": "#3a3a3a",
       "emoji": "🍕",
-      "info": "Wechselndes Angebot an mehreren Stationen (Pizza, Pasta, Salat, Green Grill). Für München wird kein Speiseplan online veröffentlicht – der Wochen-PDF auf dave-b.com gehört zum Standort Berlin. Ersetzt das frühere Aramark-Restaurant.",
+      "info": "Wechselndes Tagesangebot an mehreren Stationen (Pizza, Pasta, OMG, InGreen, Dessert). Den Speiseplan gibt es nur vor Ort auf dem Bildschirm und in der Sodexo-App „Everyday“ (Standort auswählen) – nicht öffentlich im Web. Ersetzt das frühere Aramark-Restaurant.",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00",
+      "kind": "info-daily"
     },
     {
       "id": "paulaner",
@@ -207,7 +208,7 @@
         "2026-11-23"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00"
     },
     {
       "id": "losteria",
@@ -221,7 +222,7 @@
       "emoji": "🍕",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -236,7 +237,7 @@
       "emoji": "🍝",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -252,7 +253,7 @@
       "emoji": "🍔",
       "weeks": [],
       "status": "ok",
-      "checkedAt": "2026-12-17T09:39:10+00:00",
+      "checkedAt": "2026-12-17T10:31:40+00:00",
       "kind": "static"
     },
     {
@@ -269,7 +270,7 @@
       "emoji": "🎄",
       "weeks": [],
       "status": "info",
-      "checkedAt": "2026-12-17T09:39:10+00:00"
+      "checkedAt": "2026-12-17T10:31:40+00:00"
     }
   ]
 }

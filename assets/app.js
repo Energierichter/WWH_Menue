@@ -129,7 +129,16 @@
     writeHash();
     if (r.kind === "static") { await loadStatic(r); return; }
     const weeks = r.weeks || [];
-    if (!weeks.length) { renderProfile(r); return; }
+    if (!weeks.length) {
+      renderProfile(r);
+      if (r.kind === "info-daily") {
+        try {
+          const m = await getJSON(`data/${r.id}/latest.json`);
+          if (state.restaurant === r && m.daily && m.daily.date === todayISO()) { state.menu = m; renderDailyBlock(m.daily, true); }
+        } catch { /* kein Aushang */ }
+      }
+      return;
+    }
     await loadUpcoming(r);
   }
 
@@ -242,19 +251,35 @@
     });
   }
 
+  // Tagesaushang (von Hand nach Foto gepflegt), nur am angegebenen Tag
+  function dailyHtml(daily) {
+    return `
+      <section class="day-block daily">
+        <div class="day-head"><h2>${esc(daily.title || "Mittagsmenü heute")}</h2><span>${fmtDate(daily.date, { weekday: "long", day: "numeric", month: "long" })}</span></div>
+        <div class="static-info"><span>📋 ${esc(daily.source || "Aushang vor Ort")}</span>
+          ${daily.photo ? `<button type="button" class="btn" id="showDaily">📷 Aushang ansehen</button>` : ""}</div>
+        ${(daily.notes || []).map((n) => `<p class="gallery-hint">ℹ️ ${esc(n)}</p>`).join("")}
+        <div class="grid">${daily.dishes.map((d, i) => dishCard(d, `d#${i}`)).join("")}</div>
+      </section>`;
+  }
+  function bindDailyPhoto(daily) {
+    $("#showDaily")?.addEventListener("click", () => {
+      $("#lightboxImg").src = daily.photo; $("#lightboxImg").alt = "Foto des Tagesaushangs"; $("#lightboxCap").textContent = `Aushang · ${fmtDate(daily.date, { day: "numeric", month: "long" })}`;
+      $("#lightbox").showModal();
+    });
+  }
+  function renderDailyBlock(daily, prepend) {
+    $("#menu").insertAdjacentHTML(prepend ? "afterbegin" : "beforeend", dailyHtml(daily));
+    bindDailyPhoto(daily);
+  }
+
   function renderGallery() {
     hideMenuChrome();
     const imgs = state.menu.images || [];
     const ts = state.menu.fetchedAt ? new Date(state.menu.fetchedAt).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }) : "–";
     $("#updated").textContent = `Zuletzt aktualisiert: ${ts}`;
     const daily = state.menu.daily && state.menu.daily.date === todayISO() ? state.menu.daily : null;
-    $("#menu").innerHTML = `${daily ? `
-      <section class="day-block daily">
-        <div class="day-head"><h2>${esc(daily.title || "Mittagsmenü heute")}</h2><span>${fmtDate(daily.date, { weekday: "long", day: "numeric", month: "long" })}</span></div>
-        <div class="static-info"><span>📋 ${esc(daily.source || "Aushang vor Ort")}</span>
-          ${daily.photo ? `<button type="button" class="btn" id="showDaily">📷 Aushang ansehen</button>` : ""}</div>
-        <div class="grid">${daily.dishes.map((d, i) => dishCard(d, `d#${i}`)).join("")}</div>
-      </section>
+    $("#menu").innerHTML = `${daily ? dailyHtml(daily) + `
       <h2 class="section-title">Karte von der Website</h2>` : ""}
       <p class="gallery-hint">Dieses Restaurant veröffentlicht seine Karte als Fotos – automatisch von der Website übernommen. Zum Vergrößern antippen.</p>
       <div class="gallery">${imgs.map((im, i) => `
@@ -264,10 +289,7 @@
           </button>
           <figcaption>${esc(im.section)}</figcaption>
         </figure>`).join("")}</div>`;
-    $("#showDaily")?.addEventListener("click", () => {
-      $("#lightboxImg").src = daily.photo; $("#lightboxImg").alt = "Foto des Tagesaushangs"; $("#lightboxCap").textContent = `Aushang · ${fmtDate(daily.date, { day: "numeric", month: "long" })}`;
-      $("#lightbox").showModal();
-    });
+    if (daily) bindDailyPhoto(daily);
     $("#menu").querySelectorAll(".shot").forEach((b) => b.addEventListener("click", () => {
       const im = imgs[+b.dataset.i];
       $("#lightboxImg").src = im.src; $("#lightboxImg").alt = im.alt; $("#lightboxCap").textContent = im.section;
@@ -301,7 +323,7 @@
   }
 
   const allergenTitle = (code) => {
-    const legend = state.menu?.legend?.allergens || {};
+    const legend = { ...(state.menu?.daily?.legend || {}), ...(state.menu?.legend?.allergens || {}) };
     return legend[code] || ADDITIVES[code] || code;
   };
 
