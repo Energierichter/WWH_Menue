@@ -10,103 +10,6 @@
   ],
   "days": [
     {
-      "date": "2026-12-16",
-      "weekday": "Mittwoch",
-      "dishes": [
-        {
-          "category": "Suppentopf",
-          "name": "Tagessuppe",
-          "description": "täglich wechselnd – bitte Hinweis an der Ausgabe beachten",
-          "price": "1,39 €",
-          "tags": [],
-          "allergens": [],
-          "unknown": true
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Schnitzel Wiener Art vom Schwein",
-          "description": "Goldbraun ausgebackenes Schweineschnitzel mit Zitrone und fruchtigen Preiselbeeren.",
-          "price": "5,90 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Genuss & Leben",
-          "name": "Bratkartoffeln",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Kalbsrahmbraten mit Estragon",
-          "description": "Zart geschmorter Kalbsbraten in einer feinen Rahmsauce mit Dijon-Senf und frischem Estragon.",
-          "price": "6,40 €",
-          "tags": [
-            "fleisch"
-          ],
-          "allergens": [
-            "g",
-            "i",
-            "l"
-          ]
-        },
-        {
-          "category": "Wochenaktion",
-          "name": "Butterspätzle",
-          "description": "",
-          "price": "1,60 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Show Cooking",
-          "name": "Türkischer Börek mit Kartoffeln & Feta",
-          "description": "Knusprig gebackener Yufkateig mit einer würzigen Füllung aus Kartoffeln, Feta, Petersilie und Pul Biber, dazu frischer Salat, Minzjoghurt und Granatapfelkerne.",
-          "price": "6,10 €",
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "a",
-            "c",
-            "g"
-          ]
-        },
-        {
-          "category": "Vegetarische / Vegane Oase",
-          "name": "Koreanische Gochujang-Reispfanne",
-          "description": "Würzige Reispfanne mit geröstetem Bio-Tofu, Shiitake, Karotten, Frühlingszwiebeln und geröstetem Sesam.",
-          "price": "5,90 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "a",
-            "f",
-            "k"
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-12-17",
       "weekday": "Donnerstag",
       "dishes": [
@@ -446,5 +349,5 @@
     }
   },
   "restaurant": "baywa",
-  "fetchedAt": "2026-12-17T10:32:29+00:00"
+  "fetchedAt": "2026-12-18T09:38:17+00:00"
 }
