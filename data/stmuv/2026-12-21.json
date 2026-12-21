@@ -1,0 +1,234 @@
+{
+  "week": {
+    "from": "2026-12-21",
+    "to": "2026-12-25"
+  },
+  "notes": [
+    "Für externe Gäste gilt der Einlass ab 12.15 Uhr und wir erheben einen Preisaufschlag von 15%.",
+    "Bitte beachten Sie unser Angebot an der Salat-Theke pro 100 g 1,60 €",
+    "Beilagen 1,70€; Desserts: 2,10€"
+  ],
+  "days": [
+    {
+      "date": "2026-12-21",
+      "weekday": "Montag",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Mais",
+          "price": "1,30 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Penne Puttanesca / Tomate / Kapern / Oliven / Basilikum",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "a1",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Linseneintopf / Spätzle / Wiener Würstl",
+          "price": "6,90 € - 7,40 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "a1",
+            "f",
+            "c",
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "*Heimatteller* Rostbratwürstl / Kren / Sauerkraut / Kartoffelpüree",
+          "price": "7,90 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "g",
+            "i",
+            "o",
+            "2",
+            "3",
+            "4",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Suppe",
+          "name": "Tomate",
+          "price": "1,30 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j"
+          ]
+        },
+        {
+          "category": "Essen I",
+          "name": "Gelbes Thaicurry / Gemüse / Jasminreis",
+          "price": "5,90 €",
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen II",
+          "name": "Golden State Orange Chicken / Reis / Karotten / Sesam",
+          "price": "6,90 € - 7,40 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "a1",
+            "f",
+            "c",
+            "i",
+            "j",
+            "k"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "Backhendlschnitzel / Kartoffel - Feldsalat / Limettenschmand",
+          "price": "9,20 €",
+          "tags": [
+            "geflügel"
+          ],
+          "allergens": [
+            "a1",
+            "c",
+            "g",
+            "i",
+            "j"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Essen I",
+          "name": "Betriebsurlaub bis 10.01.27 - wir wünschen Ihnen von Herzen frohe Weihnachten",
+          "price": "5,90 €",
+          "tags": [],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Essen I",
+          "name": "Betriebsurlaub bis 10.01.27 - wir wünschen Ihnen frohe Weihnachten",
+          "price": "5,90 €",
+          "tags": [],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "Freitag",
+      "dishes": [
+        {
+          "category": "Essen I",
+          "name": "Betriebsurlaub bis 10.01.27 - wir wünschen Ihnen frohe Weihnachten",
+          "price": "5,90 €",
+          "tags": [],
+          "allergens": []
+        }
+      ]
+    }
+  ],
+  "weekly": [
+    {
+      "category": "Wochendessert",
+      "name": "OreoTisu / Mascarpone / Espresso",
+      "price": "2,10 €",
+      "tags": [],
+      "allergens": [
+        "a1",
+        "f",
+        "c",
+        "g"
+      ]
+    },
+    {
+      "category": "Wochendessert",
+      "name": "Bayerisch Creme / Himbeere",
+      "price": "2,10 €",
+      "tags": [],
+      "allergens": [
+        "c",
+        "g"
+      ]
+    }
+  ],
+  "legend": {
+    "allergens": {
+      "a": "Gluten",
+      "a1": "Weizen",
+      "a2": "Roggen",
+      "a3": "Gerste",
+      "a4": "Hafer",
+      "a5": "Dinkel",
+      "b": "Krebstiere",
+      "c": "Ei",
+      "d": "Fische",
+      "e": "Erdnuss",
+      "f": "Soja",
+      "g": "Milch & Laktose",
+      "h": "Schalenfrucht",
+      "h1": "Mandel",
+      "h2": "Haselnuss",
+      "h3": "Walnuss",
+      "h4": "Cashew",
+      "h5": "Pistazie",
+      "i": "Sellerie",
+      "j": "Senf/Senfsaat",
+      "k": "Sesam",
+      "l": "Schwefeldioxid",
+      "m": "Lupin",
+      "n": "Weichtiere",
+      "o": "Kann Alkohol enthalten"
+    }
+  },
+  "restaurant": "stmuv",
+  "fetchedAt": "2026-12-21T09:48:57+00:00"
+}

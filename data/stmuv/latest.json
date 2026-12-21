@@ -1,7 +1,7 @@
 {
   "week": {
-    "from": "2026-12-14",
-    "to": "2026-12-18"
+    "from": "2026-12-21",
+    "to": "2026-12-25"
   },
   "notes": [
     "Für externe Gäste gilt der Einlass ab 12.15 Uhr und wir erheben einen Preisaufschlag von 15%.",
@@ -10,24 +10,25 @@
   ],
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "weekday": "Montag",
       "dishes": [
         {
           "category": "Suppe",
-          "name": "Karotte / Ingwer",
+          "name": "Mais",
           "price": "1,30 €",
           "tags": [
             "vegan"
           ],
           "allergens": [
             "i",
-            "j"
+            "j",
+            "k"
           ]
         },
         {
           "category": "Essen I",
-          "name": "Penne Arrabiata / Rucola",
+          "name": "Penne Puttanesca / Tomate / Kapern / Oliven / Basilikum",
           "price": "5,90 €",
           "tags": [
             "vegan"
@@ -40,30 +41,46 @@
         },
         {
           "category": "Essen II",
-          "name": "Frikasse vom Huhn / Erbsen / Karotten / Champignons / Reis",
+          "name": "Linseneintopf / Spätzle / Wiener Würstl",
           "price": "6,90 € - 7,40 €",
           "tags": [
-            "geflügel"
+            "schwein"
           ],
           "allergens": [
             "a1",
-            "a3",
+            "f",
             "c",
-            "g",
             "i",
             "j",
-            "o"
+            "k"
+          ]
+        },
+        {
+          "category": "Essen III",
+          "name": "*Heimatteller* Rostbratwürstl / Kren / Sauerkraut / Kartoffelpüree",
+          "price": "7,90 €",
+          "tags": [
+            "schwein"
+          ],
+          "allergens": [
+            "g",
+            "i",
+            "o",
+            "2",
+            "3",
+            "4",
+            "7"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "weekday": "Dienstag",
       "dishes": [
         {
           "category": "Suppe",
-          "name": "Mediterran Gemüse",
+          "name": "Tomate",
           "price": "1,30 €",
           "tags": [
             "vegan"
@@ -75,7 +92,7 @@
         },
         {
           "category": "Essen I",
-          "name": "Kichererbsencurry / gebackene Süßkartoffel / Reis",
+          "name": "Gelbes Thaicurry / Gemüse / Jasminreis",
           "price": "5,90 €",
           "tags": [
             "vegan"
@@ -88,210 +105,73 @@
         },
         {
           "category": "Essen II",
-          "name": "Japan Curry / Chicken Katsu / Duftreis",
+          "name": "Golden State Orange Chicken / Reis / Karotten / Sesam",
           "price": "6,90 € - 7,40 €",
           "tags": [
             "geflügel"
           ],
           "allergens": [
             "a1",
+            "f",
             "c",
             "i",
-            "j"
+            "j",
+            "k"
           ]
         },
         {
           "category": "Essen III",
-          "name": "*Heimatteller* Krustenbraten vom Schwein / Krautsalat / Kartoffelknödel",
-          "price": "9,90 €",
+          "name": "Backhendlschnitzel / Kartoffel - Feldsalat / Limettenschmand",
+          "price": "9,20 €",
           "tags": [
-            "schwein"
+            "geflügel"
           ],
           "allergens": [
             "a1",
             "c",
             "g",
             "i",
-            "j",
-            "o"
+            "j"
           ]
         }
       ]
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "weekday": "Mittwoch",
       "dishes": [
         {
-          "category": "Suppe",
-          "name": "Türkische Linse",
-          "price": "1,30 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "i",
-            "j"
-          ]
-        },
-        {
           "category": "Essen I",
-          "name": "Quinoaeintopf / Kidneybohnen / Paprika / Kokos",
+          "name": "Betriebsurlaub bis 10.01.27 - wir wünschen Ihnen von Herzen frohe Weihnachten",
           "price": "5,90 €",
-          "tags": [
-            "vegan"
-          ],
+          "tags": [],
           "allergens": []
-        },
-        {
-          "category": "Essen II",
-          "name": "Poulet Mafé / Erdnuss / Duftreis / Blattsalat",
-          "price": "6,90 € - 7,40 €",
-          "tags": [
-            "geflügel"
-          ],
-          "allergens": [
-            "d",
-            "e",
-            "i",
-            "j"
-          ]
-        },
-        {
-          "category": "Essen III",
-          "name": "*Heimatteller* Abgebräunter Leberkas / Spiegelei / Bratkartoffeln",
-          "price": "7,80 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "c",
-            "i",
-            "j"
-          ]
         }
       ]
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "weekday": "Donnerstag",
       "dishes": [
         {
-          "category": "Suppe",
-          "name": "Indisch Blumenkohl",
-          "price": "1,30 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "i",
-            "j",
-            "k"
-          ]
-        },
-        {
           "category": "Essen I",
-          "name": "Tom Kha / Gemüse / Reis",
+          "name": "Betriebsurlaub bis 10.01.27 - wir wünschen Ihnen frohe Weihnachten",
           "price": "5,90 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "f",
-            "i",
-            "j",
-            "4"
-          ]
-        },
-        {
-          "category": "Essen II",
-          "name": "Kasspatzn / Röstzwiebel / Blattsalat",
-          "price": "6,90 € - 7,40 €",
           "tags": [],
-          "allergens": [
-            "a1",
-            "c",
-            "g",
-            "i",
-            "j"
-          ]
-        },
-        {
-          "category": "Essen III",
-          "name": "Bayrischer Pulled Pork Burger / Laugenbun / Wedges / Krautsalat",
-          "price": "8,50 €",
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "a1",
-            "g",
-            "i",
-            "j"
-          ]
+          "allergens": []
         }
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "weekday": "Freitag",
       "dishes": [
         {
-          "category": "Suppe",
-          "name": "Curry / Paprika",
-          "price": "1,30 €",
-          "tags": [
-            "vegan"
-          ],
-          "allergens": [
-            "i",
-            "j",
-            "k"
-          ]
-        },
-        {
           "category": "Essen I",
-          "name": "Lebkuchenstrudel / Vanillesauce",
+          "name": "Betriebsurlaub bis 10.01.27 - wir wünschen Ihnen frohe Weihnachten",
           "price": "5,90 €",
           "tags": [],
-          "allergens": [
-            "a1",
-            "c",
-            "g",
-            "h1",
-            "h2",
-            "f"
-          ]
-        },
-        {
-          "category": "Essen II",
-          "name": "Kürbisknödel / Weiße Schoko Ingwer Sauce / Ofengemüse",
-          "price": "6,90 € - 7,40 €",
-          "tags": [],
-          "allergens": [
-            "a1",
-            "c",
-            "g",
-            "f",
-            "i",
-            "j"
-          ]
-        },
-        {
-          "category": "Essen III",
-          "name": "Backfisch / Seelachs / Kartoffel Radieserlsalat / Remouladensauce",
-          "price": "9,00 €",
-          "tags": [
-            "fisch"
-          ],
-          "allergens": [
-            "a1",
-            "c",
-            "g",
-            "d",
-            "i",
-            "j"
-          ]
+          "allergens": []
         }
       ]
     }
@@ -299,25 +179,19 @@
   "weekly": [
     {
       "category": "Wochendessert",
-      "name": "Nougat Panna Cotta / Zimtkirschen",
+      "name": "OreoTisu / Mascarpone / Espresso",
       "price": "2,10 €",
       "tags": [],
       "allergens": [
+        "a1",
+        "f",
+        "c",
         "g"
       ]
     },
     {
       "category": "Wochendessert",
-      "name": "Topfen / Gewürzkürbis",
-      "price": "2,10 €",
-      "tags": [],
-      "allergens": [
-        "g"
-      ]
-    },
-    {
-      "category": "Wochendessert",
-      "name": "Zimtmousse / Blutorange",
+      "name": "Bayerisch Creme / Himbeere",
       "price": "2,10 €",
       "tags": [],
       "allergens": [
@@ -356,5 +230,5 @@
     }
   },
   "restaurant": "stmuv",
-  "fetchedAt": "2026-12-18T09:38:17+00:00"
+  "fetchedAt": "2026-12-21T09:48:57+00:00"
 }

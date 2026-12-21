@@ -1,7 +1,7 @@
 {
   "week": {
-    "from": "2026-12-14",
-    "to": "2026-12-18"
+    "from": "2026-12-21",
+    "to": "2026-12-25"
   },
   "notes": [
     "Täglich von 11:30 – 14:30 Uhr",
@@ -10,153 +10,127 @@
   ],
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "weekday": "Montag",
       "dishes": [
         {
           "category": "Tagesgericht",
-          "name": "Hirschgulasch an Butterspätzle",
+          "name": "Hähnchenschenkel in Tomatensoße mit Oliven an Bratkartoffeln",
           "price": null,
           "tags": [
-            "fleisch"
-          ],
-          "allergens": [
-            "A",
-            "D",
-            "l1"
-          ]
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Gebratener Tofu mit Gemüse und Hummus",
-          "price": null,
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "M",
-            "F"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Dienstag",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Rigatoni in getrocknetem Tomaten-Ricotta-Pesto mit Nüssen und Beilagensalat",
-          "price": null,
-          "tags": [],
-          "allergens": [
-            "A",
-            "D",
-            "l1",
-            "K3",
-            "L"
-          ]
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Gebratener Tofu mit Gemüse und Hummus",
-          "price": null,
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "M",
-            "F"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "weekday": "Mittwoch",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Naturschnitzel vom Schwein in Bratensoße an Salzkartoffeln",
-          "price": null,
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "l1"
-          ]
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Gebratener Tofu mit Gemüse und Hummus",
-          "price": null,
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "M",
-            "F"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "weekday": "Donnerstag",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Käsespätzle mit Speck und Röstzwiebeln an Salat Bouquet",
-          "price": null,
-          "tags": [
-            "schwein"
-          ],
-          "allergens": [
-            "A",
-            "D",
-            "l1",
-            "L"
-          ]
-        },
-        {
-          "category": "Vegetarisch",
-          "name": "Gebratener Tofu mit Gemüse und Hummus",
-          "price": null,
-          "tags": [
-            "vegetarisch"
-          ],
-          "allergens": [
-            "M",
-            "F"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "weekday": "Freitag",
-      "dishes": [
-        {
-          "category": "Tagesgericht",
-          "name": "Gegrilltes Zanderfilet an gebratenem Gemüse und Kräuterreis",
-          "price": null,
-          "tags": [
-            "fisch",
-            "fleisch"
+            "geflügel"
           ],
           "allergens": []
         },
         {
           "category": "Vegetarisch",
-          "name": "Gebratener Tofu mit Gemüse und Hummus",
+          "name": "Ravioli Ricotta und Spinat gefüllt in Grana-Padano-Rahmsoße an Salat Bouquet",
           "price": null,
           "tags": [
             "vegetarisch"
           ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Dienstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Jägerschnitzel vom Schwein an Kartoffelpüree",
+          "price": null,
+          "tags": [
+            "schwein"
+          ],
           "allergens": [
-            "M",
-            "F"
+            "A",
+            "D",
+            "l1"
           ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Ravioli Ricotta und Spinat gefüllt in Grana-Padano-Rahmsoße an Salat Bouquet",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Mittwoch",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "Tagliatelle alla Bolognese an Beilagensalat",
+          "price": null,
+          "tags": [
+            "fleisch"
+          ],
+          "allergens": [
+            "A",
+            "D",
+            "l1",
+            "L"
+          ]
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Ravioli Ricotta und Spinat gefüllt in Grana-Padano-Rahmsoße an Salat Bouquet",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "Donnerstag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "**** Feiertag ****",
+          "price": null,
+          "tags": [],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Ravioli Ricotta und Spinat gefüllt in Grana-Padano-Rahmsoße an Salat Bouquet",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "Freitag",
+      "dishes": [
+        {
+          "category": "Tagesgericht",
+          "name": "**** Feiertag ****",
+          "price": null,
+          "tags": [],
+          "allergens": []
+        },
+        {
+          "category": "Vegetarisch",
+          "name": "Ravioli Ricotta und Spinat gefüllt in Grana-Padano-Rahmsoße an Salat Bouquet",
+          "price": null,
+          "tags": [
+            "vegetarisch"
+          ],
+          "allergens": []
         }
       ]
     }
@@ -166,5 +140,5 @@
     "allergens": {}
   },
   "restaurant": "rothof",
-  "fetchedAt": "2026-12-18T09:38:17+00:00"
+  "fetchedAt": "2026-12-21T09:48:57+00:00"
 }
